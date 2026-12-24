@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AxonTraining: entrenamiento y nutrición en Barinas</title>
+<meta name="description" content="Entrenamiento y nutrición a tu medida con Jesús Vela y su equipo en Barinas. Plan Básico desde $50, Acompañado y programa Premium de 3 meses.">
+<link rel="icon" href="axon-icono.webp">
+<style>html,body{background:#050505;margin:0;color-scheme:dark}</style>
+</head>
+<body>
+<!-- AXONTRAINING | Jesús Vela | Código para widget HTML de Elementor (plantilla: Elementor Canvas, contenedor ancho completo, sin relleno) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Mrs+Saint+Delafield&display=swap">
+
+<style>
+/* Layout: cinematic black stage, metallic gold as light source; poster-weight condensed display over quiet sans body */
+#axon {
+  --ink: #050505;
+  --coal: #0c0b08;
+  --panel: #14120d;
+  --panel-2: #1c1912;
+  --line: rgba(212, 175, 55, .22);
+  --line-soft: rgba(244, 239, 227, .08);
+  --gold: #d4af37;
+  --gold-hi: #f8e7a6;
+  --gold-lo: #8f6b22;
+  --bone: #f4efe3;
+  --mute: #aaa290;
+  --wa: #25d366;
+  --metal: linear-gradient(100deg, #8f6b22 0%, #d4af37 18%, #fff3c4 34%, #e2bf55 48%, #9a7424 64%, #f1d77e 82%, #8f6b22 100%);
+  --f-display: 'Anton', Impact, 'Arial Narrow Bold', 'Helvetica Neue', sans-serif;
+  --f-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --f-script: 'Mrs Saint Delafield', 'Brush Script MT', cursive;
+  --gut-l: max(20px, env(safe-area-inset-left, 0px));
+  --gut-r: max(20px, env(safe-area-inset-right, 0px));
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --nav-h: 76px;
+  --admin: 0px;
+
+  position: relative;
+  width: calc(100vw - var(--sbw, 0px));
+  margin-left: calc(50% - 50vw + var(--sbw, 0px) / 2);
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--f-body);
+  font-size: 17px;
+  line-height: 1.65;
+  overflow-x: clip;
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+}
+body.admin-bar #axon { --admin: 32px; }
+@media (max-width: 782px) { body.admin-bar #axon { --admin: 46px; } }
+
+#axon *, #axon *::before, #axon *::after { box-sizing: border-box; margin: 0; padding: 0; }
+#axon img, #axon video { display: block; max-width: 100%; height: auto; }
+#axon a { color: inherit; text-decoration: none; }
+#axon button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+#axon ul { list-style: none; }
+#axon h1, #axon h2, #axon h3, #axon h4 { font-family: var(--f-display); font-weight: 400; line-height: .95; letter-spacing: .01em; text-transform: uppercase; text-wrap: balance; color: var(--bone); }
+#axon p { text-wrap: pretty; }
+#axon :focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; border-radius: 4px; }
+#axon ::selection { background: var(--gold); color: var(--ink); }
+
+#axon .ax-wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-left: var(--gut-l); padding-right: var(--gut-r); }
+#axon .ax-sec { padding-block: clamp(80px, 11vw, 150px); position: relative; scroll-margin-top: calc(var(--nav-h) + var(--admin)); }
+#axon .ax-metal { background: var(--metal); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: ax-shine 7s linear infinite; }
+@keyframes ax-shine { to { background-position: -220% 0; } }
+
+#axon .ax-h2 { font-size: clamp(2.6rem, 6.4vw, 5.4rem); }
+#axon .ax-lead { color: var(--mute); font-size: clamp(1rem, 1.3vw, 1.15rem); max-width: 58ch; }
+#axon .ax-head { display: grid; gap: 22px; margin-bottom: clamp(44px, 6vw, 72px); }
+#axon .ax-head--center { justify-items: center; text-align: center; }
+#axon .ax-kick { display: inline-flex; align-items: center; gap: 12px; color: var(--gold); font-weight: 700; font-size: .95rem; }
+#axon .ax-kick::before { content: ""; width: 34px; height: 1px; background: var(--metal); }
+
+/* buttons */
+#axon .ax-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 56px; padding: 0 30px; border-radius: 999px; font-weight: 800; font-size: .98rem; letter-spacing: .02em; isolation: isolate; overflow: hidden; transition: transform .35s var(--ease), box-shadow .35s var(--ease), color .3s; }
+#axon .ax-btn svg { width: 20px; height: 20px; flex: none; }
+#axon .ax-btn--gold { background: var(--metal); background-size: 220% 100%; color: #1a1306; box-shadow: 0 10px 40px -10px rgba(212, 175, 55, .55), inset 0 1px 0 rgba(255, 255, 255, .5); animation: ax-shine 6s linear infinite; }
+#axon .ax-btn--gold::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, .65) 50%, transparent 70%); transform: translateX(-120%); transition: transform .8s var(--ease); z-index: -1; }
+#axon .ax-btn--gold:hover { transform: translateY(-3px); box-shadow: 0 18px 50px -10px rgba(212, 175, 55, .75), inset 0 1px 0 rgba(255, 255, 255, .5); }
+#axon .ax-btn--gold:hover::after { transform: translateX(120%); }
+#axon .ax-btn--line { border: 1px solid var(--line); color: var(--bone); background: rgba(255, 255, 255, .02); backdrop-filter: blur(6px); }
+#axon .ax-btn--line:hover { border-color: var(--gold); color: var(--gold-hi); transform: translateY(-3px); }
+
+/* progress + cursor */
+#axon .ax-progress { position: fixed; top: var(--admin); left: 0; height: 2px; width: 100%; transform-origin: 0 50%; transform: scaleX(0); background: var(--metal); z-index: 10002; pointer-events: none; }
+#axon .ax-cursor, #axon .ax-cursor-dot { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 10005; border-radius: 50%; opacity: 0; transition: opacity .3s, width .3s var(--ease), height .3s var(--ease), background .3s, border-color .3s; }
+#axon .ax-cursor { width: 38px; height: 38px; margin: -19px 0 0 -19px; border: 1px solid rgba(248, 231, 166, .7); mix-blend-mode: difference; }
+#axon .ax-cursor-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: var(--gold-hi); }
+#axon .ax-cursor.is-hover { width: 70px; height: 70px; margin: -35px 0 0 -35px; background: rgba(248, 231, 166, .12); border-color: var(--gold-hi); }
+@media (pointer: fine) { #axon.has-cursor .ax-cursor, #axon.has-cursor .ax-cursor-dot { opacity: 1; } }
+
+/* ===== NAV ===== */
+#axon .ax-nav { position: fixed; top: var(--admin); left: 0; right: 0; z-index: 10000; padding-top: env(safe-area-inset-top, 0px); transition: background .4s, border-color .4s, backdrop-filter .4s; border-bottom: 1px solid transparent; }
+#axon .ax-nav.is-solid { background: rgba(5, 5, 5, .82); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border-bottom-color: var(--line-soft); }
+#axon .ax-nav .ax-wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: var(--nav-h); }
+#axon .ax-brand { display: flex; align-items: center; gap: 12px; }
+#axon .ax-brand img { width: 46px; height: auto; filter: drop-shadow(0 0 14px rgba(212, 175, 55, .35)); }
+#axon .ax-brand b { font-family: var(--f-display); font-weight: 400; font-size: 1.45rem; letter-spacing: .06em; }
+#axon .ax-links { display: flex; gap: 34px; font-weight: 600; font-size: .95rem; color: var(--mute); }
+#axon .ax-links a { position: relative; padding-block: 6px; transition: color .3s; }
+#axon .ax-links a::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 1px; background: var(--metal); transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease); }
+#axon .ax-links a:hover { color: var(--bone); }
+#axon .ax-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+#axon .ax-nav .ax-btn { min-height: 46px; padding: 0 22px; font-size: .9rem; }
+#axon .ax-burger { display: none; width: 46px; height: 46px; border: 1px solid var(--line); border-radius: 50%; place-items: center; }
+#axon .ax-burger span { display: block; width: 18px; height: 1.5px; background: var(--gold-hi); box-shadow: 0 6px 0 var(--gold-hi), 0 -6px 0 var(--gold-hi); }
+#axon .ax-menu { position: fixed; inset: 0; z-index: 10001; background: radial-gradient(circle at 70% 20%, rgba(212, 175, 55, .16), transparent 55%), var(--ink); display: grid; align-content: center; gap: 10px; padding: 0 var(--gut-r) 0 var(--gut-l); clip-path: circle(0 at calc(100% - 44px) 40px); transition: clip-path .7s var(--ease); visibility: hidden; }
+#axon .ax-menu.is-open { clip-path: circle(150% at calc(100% - 44px) 40px); visibility: visible; }
+#axon .ax-menu a:not(.ax-btn) { font-family: var(--f-display); font-size: clamp(2.6rem, 12vw, 4rem); text-transform: uppercase; line-height: 1.1; }
+#axon .ax-menu .ax-btn { margin-top: 26px; justify-self: start; }
+#axon .ax-menu-close { position: absolute; top: calc(18px + var(--admin)); right: var(--gut-r); width: 46px; height: 46px; border: 1px solid var(--line); border-radius: 50%; font-size: 1.4rem; color: var(--gold-hi); }
+
+/* ===== HERO ===== */
+#axon .ax-hero { position: relative; min-height: min(100svh, 980px); display: grid; align-items: center; padding-top: calc(var(--nav-h) + var(--admin) + 30px); padding-bottom: 70px; overflow: hidden; background: radial-gradient(ellipse 60% 70% at 72% 40%, rgba(212, 175, 55, .13), transparent 60%), var(--ink); }
+#axon .ax-hero-photo { position: absolute; top: 0; bottom: 0; right: 0; width: min(58%, 860px); }
+#axon .ax-hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; -webkit-mask-image: radial-gradient(ellipse 70% 75% at 55% 45%, #000 45%, transparent 85%); mask-image: radial-gradient(ellipse 70% 75% at 55% 45%, #000 45%, transparent 85%); animation: ax-hero-img 2.4s var(--ease) both .2s; }
+@keyframes ax-hero-img { from { opacity: 0; transform: scale(1.14); filter: brightness(.3); } to { opacity: 1; transform: scale(1); filter: brightness(1); } }
+#axon .ax-hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+#axon .ax-hero .ax-wrap { position: relative; z-index: 2; }
+#axon .ax-hero-copy { max-width: 800px; display: grid; gap: 30px; }
+#axon .ax-hero h1 { font-size: clamp(3.2rem, 7.4vw, 7.6rem); line-height: .88; display: grid; }
+#axon .ax-hero h1 .ax-ln { display: block; overflow: hidden; margin-top: -.16em; white-space: nowrap; }
+#axon .ax-hero h1 .ax-ln > span { display: block; padding: .16em 0 .04em; animation: ax-rise 1.1s var(--ease) both; }
+#axon .ax-hero h1 .ax-ln:nth-child(2) > span { animation-delay: .14s; }
+#axon .ax-hero h1 .ax-ln:nth-child(3) > span { animation-delay: .28s; }
+#axon .ax-hero h1 .ax-outline { color: transparent; -webkit-text-stroke: 1.5px var(--gold); }
+@keyframes ax-rise { from { transform: translateY(105%); } to { transform: none; } }
+#axon .ax-hero-sub { font-size: clamp(1.05rem, 1.5vw, 1.25rem); color: #d8d1c0; max-width: 46ch; animation: ax-fade 1s var(--ease) both .6s; }
+#axon .ax-hero-cta { display: flex; flex-wrap: wrap; gap: 14px; animation: ax-fade 1s var(--ease) both .75s; }
+#axon .ax-hero .ax-kick { animation: ax-fade 1s var(--ease) both .05s; }
+@keyframes ax-fade { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+#axon .ax-facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; border-top: 1px solid var(--line-soft); padding-top: 26px; animation: ax-fade 1s var(--ease) both .9s; }
+#axon .ax-fact { padding-right: 34px; margin-right: 34px; border-right: 1px solid var(--line-soft); }
+#axon .ax-fact:last-child { border: 0; margin: 0; padding: 0; }
+#axon .ax-fact strong { display: block; font-family: var(--f-display); font-weight: 400; font-size: clamp(2rem, 3.4vw, 2.8rem); line-height: 1; font-variant-numeric: tabular-nums; }
+#axon .ax-fact > span { font-size: .88rem; color: var(--mute); }
+#axon .ax-scroll { position: absolute; left: 50%; bottom: 22px; z-index: 2; width: 26px; height: 42px; border: 1px solid var(--line); border-radius: 14px; transform: translateX(-50%); }
+#axon .ax-scroll::after { content: ""; position: absolute; left: 50%; top: 8px; width: 3px; height: 8px; border-radius: 2px; background: var(--gold); transform: translateX(-50%); animation: ax-wheel 1.8s ease-in-out infinite; }
+@keyframes ax-wheel { 0% { opacity: 0; transform: translate(-50%, 0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, 14px); } }
+
+/* ===== MARQUEE ===== */
+#axon .ax-marquee { background: var(--metal); background-size: 220% 100%; animation: ax-shine 9s linear infinite; color: #120d03; overflow: hidden; transform: rotate(-1.6deg) scale(1.03); margin-block: -10px; position: relative; z-index: 3; box-shadow: 0 20px 60px -20px rgba(212, 175, 55, .5); }
+#axon .ax-marquee-track { display: flex; width: max-content; animation: ax-marq 34s linear infinite; }
+#axon .ax-marquee span { font-family: var(--f-display); font-size: clamp(1.5rem, 2.6vw, 2.2rem); text-transform: uppercase; padding: 14px 0; white-space: nowrap; display: flex; align-items: center; }
+#axon .ax-marquee span::after { content: ""; width: 14px; height: 14px; margin-inline: 30px; background: #120d03; transform: rotate(45deg); }
+@keyframes ax-marq { to { transform: translateX(-50%); } }
+
+/* ===== AUDIENCE ===== */
+#axon .ax-aud { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+#axon .ax-aud-card { position: relative; aspect-ratio: 3 / 4.2; border-radius: 22px; overflow: hidden; isolation: isolate; background: var(--panel); }
+#axon .ax-aud-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease), filter .8s; filter: grayscale(.35) brightness(.8); }
+#axon .ax-aud-card::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, transparent 30%, rgba(5, 5, 5, .55) 55%, rgba(5, 5, 5, .96) 100%); }
+#axon .ax-aud-card::after { content: ""; position: absolute; inset: 0; z-index: 3; border-radius: inherit; padding: 1px; background: var(--metal); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: .25; transition: opacity .6s; pointer-events: none; }
+#axon .ax-aud-body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 30px 28px; display: grid; gap: 12px; }
+#axon .ax-aud-body h3 { font-size: clamp(2.2rem, 3.6vw, 3.1rem); }
+#axon .ax-aud-body p { color: #cfc8b6; font-size: .97rem; display: grid; grid-template-rows: 0fr; }
+#axon .ax-aud-body ul { display: grid; gap: 6px; font-size: .9rem; color: var(--gold-hi); max-height: 0; opacity: 0; overflow: hidden; transition: max-height .7s var(--ease), opacity .5s; }
+#axon .ax-aud-body li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 10px; transform: rotate(45deg) translateY(-2px); background: var(--gold); }
+#axon .ax-aud-card:hover img { transform: scale(1.08); filter: grayscale(0) brightness(.95); }
+#axon .ax-aud-card:hover::after { opacity: 1; }
+#axon .ax-aud-card:hover ul, #axon .ax-aud-card:focus-within ul { max-height: 160px; opacity: 1; }
+#axon .ax-aud-n { position: absolute; top: 22px; right: 24px; z-index: 2; font-family: var(--f-display); font-size: 1rem; color: var(--gold); border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; background: rgba(5, 5, 5, .5); backdrop-filter: blur(6px); }
+
+/* ===== ABOUT ===== */
+#axon .ax-about { background: linear-gradient(180deg, var(--ink), var(--coal)); }
+#axon .ax-about .ax-wrap { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(40px, 7vw, 110px); align-items: center; }
+#axon .ax-about-media { position: relative; padding: 0 0 70px 0; }
+#axon .ax-about-main { border-radius: 26px; overflow: hidden; aspect-ratio: 4 / 5; position: relative; }
+#axon .ax-about-main img { width: 100%; height: 118%; object-fit: cover; object-position: 50% 20%; }
+#axon .ax-about-sub { position: absolute; right: -6%; bottom: 0; width: 46%; border-radius: 20px; overflow: hidden; aspect-ratio: 3 / 4; border: 6px solid var(--coal); box-shadow: 0 30px 70px -20px #000; }
+#axon .ax-about-sub img { width: 100%; height: 100%; object-fit: cover; }
+#axon .ax-about-badge { position: absolute; left: -18px; top: 34px; z-index: 2; width: 128px; height: 128px; border-radius: 50%; display: grid; place-items: center; text-align: center; background: var(--metal); background-size: 220% 100%; animation: ax-shine 7s linear infinite; color: #140e03; box-shadow: 0 20px 50px -12px rgba(212, 175, 55, .6); }
+#axon .ax-about-badge strong { display: block; font-family: var(--f-display); font-weight: 400; font-size: 2.7rem; line-height: .9; }
+#axon .ax-about-badge span { font-size: .72rem; font-weight: 800; line-height: 1.2; }
+#axon .ax-about-copy { display: grid; gap: 26px; }
+#axon .ax-about-copy p { color: #cfc8b6; max-width: 56ch; }
+#axon .ax-sign { font-family: var(--f-script); font-size: clamp(3.6rem, 6vw, 5rem); line-height: .8; color: var(--gold); margin-top: 4px; }
+#axon .ax-checks { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 26px; }
+#axon .ax-checks li { display: flex; gap: 12px; align-items: flex-start; font-weight: 600; font-size: .98rem; }
+#axon .ax-checks svg { width: 22px; height: 22px; flex: none; margin-top: 2px; color: var(--gold); }
+
+/* ===== BEFORE / AFTER ===== */
+#axon .ax-ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 36px); }
+#axon .ax-ba-item { display: grid; gap: 16px; }
+#axon .ax-ba { --pos: 50%; position: relative; aspect-ratio: 683 / 1200; max-height: 760px; width: 100%; border-radius: 24px; overflow: hidden; cursor: ew-resize; user-select: none; touch-action: pan-y; background: var(--panel); box-shadow: 0 40px 90px -40px rgba(0, 0, 0, .9); }
+#axon .ax-ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+#axon .ax-ba-top { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+#axon .ax-ba-top img { filter: grayscale(.85) contrast(1.05) brightness(.85); }
+#axon .ax-ba-line { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: var(--metal); box-shadow: 0 0 24px rgba(248, 231, 166, .8); }
+#axon .ax-ba-knob { position: absolute; top: 50%; left: var(--pos); width: 62px; height: 62px; margin: -31px 0 0 -31px; border-radius: 50%; display: grid; place-items: center; background: var(--metal); background-size: 220% 100%; animation: ax-shine 6s linear infinite; color: #140e03; box-shadow: 0 10px 30px rgba(0, 0, 0, .6), 0 0 0 8px rgba(212, 175, 55, .16); }
+#axon .ax-ba-knob svg { width: 28px; height: 28px; }
+#axon .ax-ba-tag { position: absolute; top: 18px; z-index: 2; font-weight: 800; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; padding: 8px 14px; border-radius: 999px; background: rgba(5, 5, 5, .62); backdrop-filter: blur(8px); border: 1px solid var(--line); }
+#axon .ax-ba-tag--l { left: 18px; }
+#axon .ax-ba-tag--r { right: 18px; color: var(--gold-hi); }
+#axon .ax-ba-hint { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 2; font-size: .82rem; font-weight: 700; padding: 8px 16px; border-radius: 999px; background: rgba(5, 5, 5, .7); backdrop-filter: blur(8px); color: var(--gold-hi); white-space: nowrap; transition: opacity .4s; }
+#axon .ax-ba.is-touched .ax-ba-hint { opacity: 0; }
+#axon .ax-ba-cap { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+#axon .ax-ba-cap strong { font-family: var(--f-display); font-weight: 400; font-size: 1.7rem; text-transform: uppercase; }
+#axon .ax-ba-cap span { color: var(--mute); font-size: .92rem; text-align: right; }
+
+/* ===== ACTION / VIDEO ===== */
+#axon .ax-action { background: var(--coal); overflow: hidden; }
+#axon .ax-action-bg { position: absolute; inset: 0; overflow: hidden; }
+#axon .ax-action-bg video { width: 100%; height: 100%; object-fit: cover; opacity: .28; filter: grayscale(.4) contrast(1.15); }
+#axon .ax-action-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--coal) 0%, rgba(12, 11, 8, .55) 30%, rgba(12, 11, 8, .55) 70%, var(--coal) 100%), radial-gradient(ellipse at 50% 50%, transparent 30%, var(--coal) 85%); }
+#axon .ax-action .ax-wrap { position: relative; }
+#axon .ax-reels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+#axon .ax-reel { position: relative; aspect-ratio: 9 / 16; border-radius: 20px; overflow: hidden; background: var(--panel); border: 1px solid var(--line-soft); transition: transform .6s var(--ease), border-color .6s; }
+#axon .ax-reel:nth-child(even) { transform: translateY(40px); }
+#axon .ax-reel video { width: 100%; height: 100%; object-fit: cover; }
+#axon .ax-reel figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 50px 18px 18px; background: linear-gradient(transparent, rgba(5, 5, 5, .92)); font-weight: 700; font-size: .92rem; }
+#axon .ax-reel figcaption small { display: block; color: var(--gold); font-weight: 600; font-size: .78rem; }
+#axon .ax-reel:hover { border-color: var(--gold); }
+#axon .ax-live { position: absolute; top: 14px; left: 14px; display: inline-flex; align-items: center; gap: 8px; font-size: .72rem; font-weight: 800; letter-spacing: .1em; padding: 6px 11px; border-radius: 999px; background: rgba(5, 5, 5, .6); backdrop-filter: blur(6px); }
+#axon .ax-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ff4b3e; box-shadow: 0 0 0 0 rgba(255, 75, 62, .6); animation: ax-ping 1.6s infinite; }
+@keyframes ax-ping { 70% { box-shadow: 0 0 0 9px rgba(255, 75, 62, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 75, 62, 0); } }
+
+/* ===== METHOD ===== */
+#axon .ax-pillars { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+#axon .ax-pillar { padding: 40px 30px 44px; display: grid; gap: 16px; align-content: start; position: relative; border-right: 1px solid var(--line-soft); transition: background .6s; }
+#axon .ax-pillar:last-child { border-right: 0; }
+#axon .ax-pillar::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 2px; background: var(--metal); transform: scaleX(0); transform-origin: left; transition: transform .7s var(--ease); }
+#axon .ax-pillar:hover { background: linear-gradient(180deg, rgba(212, 175, 55, .07), transparent); }
+#axon .ax-pillar:hover::before { transform: scaleX(1); }
+#axon .ax-pillar svg { width: 44px; height: 44px; color: var(--gold); }
+#axon .ax-pillar h3 { font-size: 1.75rem; }
+#axon .ax-pillar p { color: var(--mute); font-size: .95rem; }
+
+/* sample plan */
+#axon .ax-plan { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(30px, 5vw, 70px); margin-top: clamp(70px, 9vw, 120px); align-items: start; }
+#axon .ax-doc { background: linear-gradient(160deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-radius: 26px; padding: clamp(26px, 4vw, 44px); position: relative; overflow: hidden; box-shadow: 0 50px 100px -50px #000; }
+#axon .ax-doc::before { content: ""; position: absolute; width: 380px; height: 380px; right: -140px; top: -160px; background: radial-gradient(circle, rgba(212, 175, 55, .18), transparent 65%); }
+#axon .ax-doc-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid var(--line-soft); padding-bottom: 18px; margin-bottom: 26px; position: relative; }
+#axon .ax-doc-top img { width: 40px; }
+#axon .ax-doc-top small { color: var(--mute); font-size: .82rem; text-align: right; }
+#axon .ax-doc h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 6px; }
+#axon .ax-doc-goal { color: var(--gold-hi); font-weight: 600; font-size: .95rem; margin-bottom: 26px; }
+#axon .ax-kcal { display: flex; align-items: baseline; gap: 10px; margin-bottom: 22px; }
+#axon .ax-kcal strong { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.8rem, 5vw, 3.8rem); line-height: 1; font-variant-numeric: tabular-nums; }
+#axon .ax-kcal span { color: var(--mute); font-size: .9rem; }
+#axon .ax-macro { display: grid; grid-template-columns: 110px 1fr 70px; align-items: center; gap: 14px; padding: 10px 0; font-size: .93rem; }
+#axon .ax-macro b { font-weight: 700; }
+#axon .ax-macro em { font-style: normal; text-align: right; color: var(--gold-hi); font-weight: 800; font-variant-numeric: tabular-nums; }
+#axon .ax-bar { height: 10px; border-radius: 99px; background: rgba(255, 255, 255, .06); overflow: hidden; }
+#axon .ax-bar i { display: block; height: 100%; border-radius: inherit; background: var(--metal); background-size: 220% 100%; animation: ax-shine 5s linear infinite; }
+#axon .ax-meals { margin-top: 26px; display: grid; gap: 0; border-top: 1px solid var(--line-soft); }
+#axon .ax-meal { display: grid; grid-template-columns: 110px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line-soft); font-size: .92rem; }
+#axon .ax-meal b { color: var(--gold); font-weight: 700; }
+#axon .ax-meal span { color: #cfc8b6; }
+#axon .ax-doc-note { margin-top: 18px; font-size: .8rem; color: var(--mute); }
+
+/* timeline */
+#axon .ax-tl-title { font-size: clamp(2rem, 3.6vw, 3rem); margin-bottom: 14px; }
+#axon .ax-tl-intro { color: var(--mute); margin-bottom: 34px; font-size: .98rem; }
+#axon .ax-tl { position: relative; padding-left: 46px; }
+#axon .ax-tl ol { display: grid; gap: 30px; }
+#axon .ax-tl::before { content: ""; position: absolute; left: 15px; top: 6px; bottom: 6px; width: 1px; background: var(--line-soft); }
+#axon .ax-tl-fill { position: absolute; left: 15px; top: 6px; bottom: 6px; width: 1px; background: var(--metal); transform-origin: top; }
+#axon .ax-tl li { position: relative; display: grid; gap: 6px; }
+#axon .ax-tl li::before { content: attr(data-n); position: absolute; left: -46px; top: 0; width: 31px; height: 31px; border-radius: 50%; display: grid; place-items: center; font-family: var(--f-display); font-size: .95rem; color: #140e03; background: var(--metal); background-size: 220% 100%; }
+#axon .ax-tl small { color: var(--gold); font-weight: 700; font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
+#axon .ax-tl h4 { font-size: 1.6rem; }
+#axon .ax-tl p { color: var(--mute); font-size: .93rem; }
+
+/* ===== STEPS ===== */
+#axon .ax-steps-sec { background: var(--coal); }
+#axon .ax-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
+#axon .ax-step { position: relative; padding: 34px 26px 30px; border-radius: 22px; background: var(--panel); border: 1px solid var(--line-soft); display: grid; gap: 14px; align-content: start; overflow: hidden; transition: border-color .5s, transform .5s var(--ease); }
+#axon .ax-step:hover { border-color: var(--line); transform: translateY(-6px); }
+#axon .ax-step-n { font-family: var(--f-display); font-size: 4.6rem; line-height: .8; color: transparent; -webkit-text-stroke: 1px var(--gold); opacity: .8; }
+#axon .ax-step h3 { font-size: 1.5rem; }
+#axon .ax-step p { color: var(--mute); font-size: .93rem; }
+#axon .ax-step:not(:last-child)::after { content: ""; position: absolute; top: 58px; right: -10px; width: 20px; height: 1px; background: var(--metal); }
+
+/* ===== PRICING ===== */
+#axon .ax-price-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; align-items: stretch; }
+#axon .ax-price { position: relative; border-radius: 28px; padding: clamp(30px, 4vw, 50px); display: grid; gap: 24px; align-content: start; background: var(--panel); border: 1px solid var(--line-soft); overflow: hidden; }
+#axon .ax-price--main { background: radial-gradient(ellipse at 100% 0%, rgba(212, 175, 55, .2), transparent 55%), linear-gradient(165deg, #1d190f, #0f0d09); border: 0; }
+#axon .ax-price--main::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--metal); background-size: 220% 100%; animation: ax-shine 6s linear infinite; -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+#axon .ax-price-tag { justify-self: start; font-weight: 800; font-size: .8rem; padding: 7px 14px; border-radius: 999px; background: var(--gold); color: #140e03; }
+#axon .ax-price h3 { font-size: clamp(2rem, 3.4vw, 2.8rem); }
+#axon .ax-amount { display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+#axon .ax-amount strong { font-family: var(--f-display); font-weight: 400; font-size: clamp(4.6rem, 9vw, 7rem); line-height: .82; }
+#axon .ax-amount span { color: var(--mute); font-size: .95rem; padding-bottom: 6px; }
+#axon .ax-incl { display: grid; gap: 12px; }
+#axon .ax-incl li { display: grid; grid-template-columns: 22px 1fr; gap: 12px; font-size: .97rem; }
+#axon .ax-incl svg { width: 22px; height: 22px; color: var(--gold); margin-top: 2px; }
+#axon .ax-incl b { color: var(--bone); }
+#axon .ax-incl span { color: #cfc8b6; }
+#axon .ax-promo { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 16px; background: rgba(212, 175, 55, .1); border: 1px dashed rgba(212, 175, 55, .5); font-size: .93rem; color: var(--gold-hi); }
+#axon .ax-promo strong { font-family: var(--f-display); font-weight: 400; font-size: 1.7rem; color: var(--gold); }
+#axon .ax-pay { display: flex; flex-wrap: wrap; gap: 8px; }
+#axon .ax-pay span { font-size: .82rem; font-weight: 700; padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line-soft); color: #d8d1c0; }
+#axon .ax-price .ax-btn { justify-self: stretch; }
+
+/* ===== GALLERY ===== */
+#axon .ax-gal { columns: 4 240px; column-gap: 14px; }
+#axon .ax-gal button { display: block; width: 100%; margin-bottom: 14px; border-radius: 16px; overflow: hidden; break-inside: avoid; position: relative; cursor: zoom-in; }
+#axon .ax-gal img { width: 100%; transition: transform 1s var(--ease), filter .6s; filter: brightness(.82) saturate(.9); }
+#axon .ax-gal button:hover img { transform: scale(1.06); filter: brightness(1) saturate(1.05); }
+#axon .ax-gal button::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0); transition: box-shadow .5s; }
+#axon .ax-gal button:hover::after { box-shadow: inset 0 0 0 1px rgba(212, 175, 55, .8); }
+#axon .ax-lb { position: fixed; inset: 0; z-index: 10010; display: grid; place-items: center; padding: 70px var(--gut-r) 40px var(--gut-l); background: rgba(5, 5, 5, .95); backdrop-filter: blur(10px); opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; }
+#axon .ax-lb.is-open { opacity: 1; visibility: visible; }
+#axon .ax-lb img { max-height: 84vh; width: auto; border-radius: 14px; box-shadow: 0 40px 120px #000; }
+#axon .ax-lb-btn { position: absolute; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; color: var(--gold-hi); font-size: 1.4rem; background: rgba(5, 5, 5, .6); }
+#axon .ax-lb-x { top: calc(16px + var(--admin)); right: var(--gut-r); }
+#axon .ax-lb-p { left: var(--gut-l); top: 50%; }
+#axon .ax-lb-n { right: var(--gut-r); top: 50%; }
+
+/* ===== FAQ ===== */
+#axon .ax-faq .ax-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(30px, 6vw, 90px); align-items: start; }
+#axon .ax-qa { border-top: 1px solid var(--line); }
+#axon .ax-qa details { border-bottom: 1px solid var(--line); }
+#axon .ax-qa summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 26px 0; font-weight: 700; font-size: 1.1rem; transition: color .3s; }
+#axon .ax-qa summary::-webkit-details-marker { display: none; }
+#axon .ax-qa summary:hover { color: var(--gold-hi); }
+#axon .ax-qa summary i { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); position: relative; transition: transform .5s var(--ease), background .4s; }
+#axon .ax-qa summary i::before, #axon .ax-qa summary i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; background: var(--gold); transform: translate(-50%, -50%); }
+#axon .ax-qa summary i::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .5s var(--ease); }
+#axon .ax-qa details[open] summary i { background: rgba(212, 175, 55, .12); }
+#axon .ax-qa details[open] summary i::after { transform: translate(-50%, -50%) rotate(0); }
+#axon .ax-qa details p { color: #cfc8b6; padding: 0 50px 26px 0; max-width: 62ch; animation: ax-fade .5s var(--ease); }
+
+/* ===== FINAL CTA ===== */
+#axon .ax-final { text-align: center; overflow: hidden; background: radial-gradient(ellipse 50% 60% at 50% 45%, rgba(212, 175, 55, .2), transparent 70%), var(--ink); }
+#axon .ax-final .ax-wrap { display: grid; justify-items: center; gap: 30px; }
+#axon .ax-final-logo { width: min(320px, 70vw); filter: drop-shadow(0 0 30px rgba(212, 175, 55, .45)); animation: ax-bolt 5s infinite; }
+@keyframes ax-bolt { 0%, 86%, 100% { filter: drop-shadow(0 0 30px rgba(212, 175, 55, .45)); } 88% { filter: drop-shadow(0 0 60px rgba(255, 243, 196, .95)) brightness(1.3); } 90% { filter: drop-shadow(0 0 24px rgba(212, 175, 55, .35)); } 92% { filter: drop-shadow(0 0 70px rgba(255, 243, 196, 1)) brightness(1.45); } }
+#axon .ax-final h2 { font-size: clamp(3rem, 8vw, 7rem); max-width: 14ch; }
+#axon .ax-final p { color: #cfc8b6; max-width: 52ch; font-size: 1.1rem; }
+
+/* ===== FOOTER ===== */
+#axon .ax-foot { border-top: 1px solid var(--line-soft); padding-block: 56px calc(40px + env(safe-area-inset-bottom, 0px)); background: var(--ink); }
+#axon .ax-foot-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; align-items: start; }
+#axon .ax-foot h4 { font-family: var(--f-body); font-weight: 800; text-transform: none; font-size: .95rem; color: var(--gold); margin-bottom: 14px; letter-spacing: 0; }
+#axon .ax-foot p, #axon .ax-foot li { color: var(--mute); font-size: .95rem; }
+#axon .ax-foot ul { display: grid; gap: 8px; }
+#axon .ax-foot a:hover { color: var(--gold-hi); }
+#axon .ax-foot-brand img { width: 170px; margin-bottom: 16px; }
+#axon .ax-copy-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#axon .ax-copy-btn { font-size: .78rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--gold-hi); }
+#axon .ax-legal { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line-soft); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: .85rem; color: #6f6a5e; }
+
+/* ===== WHATSAPP FLOAT ===== */
+#axon .ax-wa { position: fixed; right: calc(22px + env(safe-area-inset-right, 0px)); bottom: calc(22px + env(safe-area-inset-bottom, 0px)); z-index: 9999; display: flex; align-items: center; gap: 12px; }
+#axon .ax-wa-btn { width: 62px; height: 62px; border-radius: 50%; background: var(--wa); display: grid; place-items: center; color: #fff; box-shadow: 0 12px 34px -6px rgba(37, 211, 102, .6); position: relative; transition: transform .35s var(--ease); }
+#axon .ax-wa-btn::before, #axon .ax-wa-btn::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--wa); animation: ax-ring 2.4s var(--ease) infinite; }
+#axon .ax-wa-btn::after { animation-delay: 1.2s; }
+@keyframes ax-ring { from { transform: scale(1); opacity: .7; } to { transform: scale(1.7); opacity: 0; } }
+#axon .ax-wa-btn svg { width: 32px; height: 32px; }
+#axon .ax-wa:hover .ax-wa-btn { transform: scale(1.08); }
+#axon .ax-wa-tip { background: var(--bone); color: #111; font-weight: 700; font-size: .88rem; padding: 10px 16px; border-radius: 14px 14px 4px 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .4); opacity: 0; transform: translateX(10px); transition: opacity .4s, transform .4s var(--ease); pointer-events: none; white-space: nowrap; }
+#axon .ax-wa.is-tip .ax-wa-tip, #axon .ax-wa:hover .ax-wa-tip { opacity: 1; transform: none; }
+
+/* ===== POPUP ===== */
+#axon .ax-pop { position: fixed; inset: 0; z-index: 10020; display: grid; place-items: center; padding: 20px var(--gut-r) 20px var(--gut-l); background: rgba(3, 3, 3, .78); backdrop-filter: blur(10px); opacity: 0; visibility: hidden; transition: opacity .5s, visibility .5s; }
+#axon .ax-pop.is-open { opacity: 1; visibility: visible; }
+#axon .ax-pop-card { position: relative; width: min(520px, 100%); max-height: calc(100svh - 40px); overflow: auto; border-radius: 28px; background: radial-gradient(ellipse at 50% 0%, rgba(212, 175, 55, .28), transparent 60%), linear-gradient(170deg, #1d190f, #0b0a07); padding: 46px clamp(24px, 5vw, 44px) 34px; text-align: center; display: grid; gap: 18px; justify-items: center; transform: translateY(40px) scale(.94); transition: transform .7s var(--ease); }
+#axon .ax-pop.is-open .ax-pop-card { transform: none; }
+#axon .ax-pop-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--metal); background-size: 220% 100%; animation: ax-shine 5s linear infinite; -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+#axon .ax-pop-x { position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); color: var(--gold-hi); font-size: 1.2rem; z-index: 2; }
+#axon .ax-pop-card img { width: 64px; }
+#axon .ax-pop-pct { font-family: var(--f-display); font-size: clamp(5.5rem, 18vw, 8rem); line-height: .82; }
+#axon .ax-pop h3 { font-size: clamp(1.8rem, 5vw, 2.3rem); }
+#axon .ax-pop p { color: #cfc8b6; font-size: .98rem; max-width: 40ch; }
+#axon .ax-pop p b { color: var(--gold-hi); }
+#axon .ax-timer { display: flex; gap: 10px; }
+#axon .ax-timer div { min-width: 76px; padding: 12px 8px 10px; border-radius: 14px; background: rgba(0, 0, 0, .45); border: 1px solid var(--line); }
+#axon .ax-timer strong { display: block; font-family: var(--f-display); font-weight: 400; font-size: 2.1rem; line-height: 1; color: var(--gold-hi); font-variant-numeric: tabular-nums; }
+#axon .ax-timer span { font-size: .72rem; color: var(--mute); font-weight: 700; }
+#axon .ax-pop .ax-btn { width: 100%; }
+#axon .ax-pop-no { font-size: .85rem; color: var(--mute); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1080px) {
+  #axon .ax-links, #axon .ax-nav .ax-btn { display: none; }
+  #axon .ax-burger { display: grid; }
+  #axon .ax-aud { grid-template-columns: 1fr 1fr; }
+  #axon .ax-aud-card:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+  #axon .ax-pillars { grid-template-columns: 1fr 1fr; }
+  #axon .ax-pillar:nth-child(2) { border-right: 0; }
+  #axon .ax-pillar:nth-child(-n+2) { border-bottom: 1px solid var(--line-soft); }
+  #axon .ax-plan, #axon .ax-faq .ax-wrap, #axon .ax-price-grid { grid-template-columns: 1fr; }
+  #axon .ax-steps { grid-template-columns: 1fr 1fr; }
+  #axon .ax-step::after { display: none; }
+  #axon .ax-reels { grid-template-columns: 1fr 1fr; }
+  #axon .ax-reel:nth-child(even) { transform: none; }
+}
+@media (max-width: 860px) {
+  #axon { font-size: 16px; }
+  #axon .ax-hero { align-items: end; min-height: min(100svh, 900px); }
+  #axon .ax-hero-photo { width: 100%; opacity: .55; }
+  #axon .ax-hero-photo img { -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 92%); mask-image: linear-gradient(180deg, #000 30%, transparent 92%); }
+  #axon .ax-facts { grid-template-columns: repeat(3, 1fr); }
+  #axon .ax-fact { padding-right: 12px; margin-right: 12px; }
+  #axon .ax-about .ax-wrap { grid-template-columns: 1fr; }
+  #axon .ax-about-sub { right: 0; }
+  #axon .ax-about-badge { left: 10px; }
+  #axon .ax-ba-grid { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; }
+  #axon .ax-foot-grid { grid-template-columns: 1fr; }
+  #axon .ax-scroll { display: none; }
+}
+@media (max-width: 600px) {
+  #axon .ax-aud, #axon .ax-steps, #axon .ax-pillars { grid-template-columns: 1fr; }
+  #axon .ax-aud-card, #axon .ax-aud-card:last-child { aspect-ratio: 4 / 5; }
+  #axon .ax-aud-body ul { max-height: 160px; opacity: 1; }
+  #axon .ax-pillar { border-right: 0; border-bottom: 1px solid var(--line-soft); }
+  #axon .ax-pillar:last-child { border-bottom: 0; }
+  #axon .ax-checks { grid-template-columns: 1fr; }
+  #axon .ax-macro { grid-template-columns: 92px 1fr 58px; gap: 10px; }
+  #axon .ax-meal { grid-template-columns: 1fr; gap: 2px; }
+  #axon .ax-fact > span { font-size: .76rem; }
+  #axon .ax-hero-cta .ax-btn { flex: 1 1 100%; }
+  #axon .ax-hero h1 { font-size: 11.4vw; }
+  #axon .ax-timer div { min-width: 0; flex: 1; }
+  #axon .ax-wa-tip { display: none; }
+  #axon .ax-qa details p { padding-right: 0; }
+  #axon .ax-lb-p, #axon .ax-lb-n { top: auto; bottom: 20px; }
+}
+
+/* ===== EQUIPO ===== */
+#axon .ax-team { padding-top: 0; background: var(--ink); overflow: hidden; }
+#axon .ax-team-photo { max-width: 1500px; margin-inline: auto; }
+#axon .ax-team-photo img { width: 100%; height: min(84vh, 860px); object-fit: cover; object-position: 50% 12%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent), linear-gradient(180deg, transparent, #000 14%, #000 55%, transparent 96%); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent), linear-gradient(180deg, transparent, #000 14%, #000 55%, transparent 96%); mask-composite: intersect; }
+#axon .ax-team-head { position: relative; margin-top: clamp(-190px, -13vw, -60px); justify-items: center; text-align: center; }
+#axon .ax-coaches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+#axon .ax-coach { position: relative; border-radius: 20px; overflow: hidden; background: #07070b; aspect-ratio: 4 / 5.4; }
+#axon .ax-coach img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transition: transform 1.1s var(--ease); }
+#axon .ax-coach:hover img { transform: scale(1.05); }
+#axon .ax-coach-body { position: absolute; inset: auto 0 0; padding: 90px 22px 20px; background: linear-gradient(transparent, rgba(5, 5, 5, .94) 62%); }
+#axon .ax-coach h3 { font-size: clamp(1.6rem, 2.5vw, 2.3rem); }
+#axon .ax-coach p { color: var(--mute); font-size: .92rem; margin-top: 6px; }
+#axon .ax-coach p b { color: var(--bone); }
+#axon .ax-prov { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 99px; background: var(--bone); color: #140e03; font-size: .78rem; font-weight: 800; }
+#axon .ax-coach a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: .92rem; color: var(--gold-hi); text-decoration: underline; text-decoration-color: var(--gold-lo); text-underline-offset: 5px; }
+#axon .ax-coach a:hover { text-decoration-color: var(--gold-hi); }
+
+/* ===== PLANES ===== */
+#axon .ax-price-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+#axon .ax-price { padding: clamp(26px, 2.6vw, 38px); display: flex; flex-direction: column; gap: 22px; }
+#axon .ax-price h3 { font-size: clamp(1.9rem, 2.6vw, 2.4rem); }
+#axon .ax-amount strong { font-size: clamp(4.2rem, 6.4vw, 5.8rem); }
+#axon .ax-amount span { line-height: 1.35; }
+#axon .ax-who { color: var(--bone); font-size: 1rem; line-height: 1.55; padding-bottom: 20px; border-bottom: 1px solid var(--line-soft); }
+#axon .ax-incl { margin-bottom: auto; }
+#axon .ax-more { align-self: center; min-height: 44px; display: inline-flex; align-items: center; font-weight: 700; font-size: .93rem; color: var(--gold-hi); text-decoration: underline; text-underline-offset: 5px; }
+#axon .ax-price .ax-btn { padding-inline: 18px; }
+#axon .ax-paybar { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; justify-content: center; margin-top: 30px; }
+#axon .ax-paybar p { color: var(--mute); font-size: .92rem; }
+#axon .ax-comp { margin-top: clamp(44px, 5vw, 64px); padding-top: clamp(30px, 4vw, 44px); border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 24px 60px; align-items: center; }
+#axon .ax-comp h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 12px; }
+#axon .ax-comp p { color: #cfc8b6; max-width: 68ch; }
+
+/* ===== PREMIUM ===== */
+#axon .ax-prem { background: radial-gradient(ellipse 70% 40% at 80% 12%, rgba(212, 175, 55, .16), transparent 70%), var(--coal); }
+#axon .ax-week { border-radius: 26px; padding: clamp(22px, 3.4vw, 44px); background: linear-gradient(160deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); }
+#axon .ax-week-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 30px; margin-bottom: 26px; }
+#axon .ax-week h3, #axon .ax-kit h3 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); }
+#axon .ax-week-top p { color: var(--gold-hi); font-weight: 600; }
+#axon .ax-days { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+#axon .ax-day { position: relative; text-align: left; padding: 20px 18px; border-radius: 16px; border: 1px solid rgba(244, 239, 227, .2); background: rgba(5, 5, 5, .4); display: grid; gap: 4px; align-content: start; transition: background .35s, color .35s, border-color .35s, transform .35s var(--ease); }
+#axon .ax-day:hover { border-color: var(--gold); transform: translateY(-3px); }
+#axon .ax-day b { font-size: .98rem; }
+#axon .ax-day span { font-family: var(--f-display); font-size: 2rem; line-height: 1.15; }
+#axon .ax-day small { font-size: .84rem; color: var(--mute); line-height: 1.35; }
+#axon .ax-day i { position: absolute; top: 16px; right: 14px; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid rgba(244, 239, 227, .35); display: grid; place-items: center; }
+#axon .ax-day i svg { width: 14px; height: 14px; opacity: 0; stroke-width: 3.4; }
+#axon .ax-day[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: #140e03; }
+#axon .ax-day[aria-pressed="true"] small { color: #3a2b08; }
+#axon .ax-day[aria-pressed="true"] i { background: #140e03; border-color: #140e03; color: var(--gold-hi); }
+#axon .ax-day[aria-pressed="true"] i svg { opacity: 1; }
+#axon .ax-win { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 16px 28px; align-items: center; }
+#axon .ax-win-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+#axon .ax-win-bar i { height: 12px; border-radius: 99px; background: rgba(255, 255, 255, .1); transition: background .4s; }
+#axon .ax-win-bar i.on { background: var(--gold); }
+#axon .ax-win strong { display: block; font-family: var(--f-display); font-weight: 400; font-size: 1.6rem; line-height: 1.15; text-transform: uppercase; }
+#axon .ax-win.is-won strong { color: var(--gold-hi); }
+#axon .ax-win span { color: #cfc8b6; font-size: .97rem; }
+#axon .ax-week-note { margin-top: 20px; font-size: .86rem; color: var(--mute); }
+#axon .ax-kit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 5vw, 60px) clamp(30px, 6vw, 90px); margin-top: clamp(50px, 7vw, 90px); }
+#axon .ax-kit h3 { margin-bottom: 14px; }
+#axon .ax-kit p { color: #cfc8b6; max-width: 58ch; }
+#axon .ax-kit-big { grid-column: 1 / -1; }
+#axon .ax-kit-big:first-child h3 { font-size: clamp(2.2rem, 4.6vw, 3.8rem); }
+#axon .ax-kit-big:first-child p { font-size: clamp(1.05rem, 1.5vw, 1.25rem); max-width: 62ch; }
+#axon .ax-kit-sup { grid-column: 1 / -1; }
+#axon .ax-kit-sup ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 40px; border-top: 1px solid var(--line); padding-top: 20px; }
+#axon .ax-kit-sup b { display: block; color: var(--gold-hi); font-size: 1.08rem; }
+#axon .ax-kit-sup span { color: #cfc8b6; font-size: .97rem; }
+#axon .ax-kit-sup small { display: block; margin-top: 20px; font-size: .86rem; color: var(--mute); }
+#axon .ax-prem-cta { margin-top: clamp(44px, 6vw, 70px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 40px; }
+#axon .ax-prem-cta strong { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.8rem, 5vw, 4rem); line-height: 1; margin-right: 6px; vertical-align: -.08em; }
+#axon [data-promo][hidden] { display: none !important; }
+
+#axon .ax-hero h1 .ax-ln { margin-top: -.05em; }
+#axon .ax-fact strong small { font-family: var(--f-body); font-weight: 700; font-size: .95rem; color: var(--gold-hi); }
+
+@media (max-width: 1080px) {
+  #axon .ax-price-grid { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
+}
+@media (max-width: 760px) {
+  #axon .ax-facts { align-items: end; }
+  #axon .ax-fact strong { font-size: clamp(1.5rem, 7.4vw, 2.4rem); white-space: nowrap; }
+  #axon .ax-fact { align-self: stretch; display: flex; flex-direction: column; justify-content: end; }
+  #axon .ax-fact > span { min-height: 2.9em; line-height: 1.45; }
+  #axon .ax-fact strong small { display: block; font-size: .8rem; line-height: 1.3; }
+  #axon .ax-coaches { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; }
+  #axon .ax-coach { aspect-ratio: 4 / 4.9; }
+  #axon .ax-coach h3 { font-size: 2.1rem; }
+  #axon .ax-comp, #axon .ax-win, #axon .ax-kit, #axon .ax-kit-sup ul { grid-template-columns: minmax(0, 1fr); }
+  #axon .ax-team-photo img { height: auto; aspect-ratio: 4 / 3; object-position: 52% 0; -webkit-mask-image: linear-gradient(180deg, transparent, #000 10%, #000 60%, transparent 98%); mask-image: linear-gradient(180deg, transparent, #000 10%, #000 60%, transparent 98%); }
+  #axon .ax-hero { min-height: 0; padding-top: calc(var(--nav-h) + var(--admin) + 215px); }
+  #axon .ax-hero-photo { bottom: auto; top: calc(var(--admin) + 34px); height: 470px; opacity: 1; }
+  #axon .ax-hero-photo img { object-position: 50% 0; -webkit-mask-image: linear-gradient(180deg, #000 45%, transparent 88%); mask-image: linear-gradient(180deg, #000 45%, transparent 88%); }
+  #axon .ax-hero-copy { gap: 22px; }
+  #axon .ax-hero .ax-kick { font-size: .86rem; }
+  #axon .ax-hero .ax-kick::before { display: none; }
+  #axon .ax-days { grid-template-columns: 1fr; gap: 8px; }
+  #axon .ax-day { grid-template-columns: 92px 74px 1fr; align-items: center; padding: 12px 52px 12px 16px; }
+  #axon .ax-day span { font-size: 1.45rem; }
+  #axon .ax-day i { top: 50%; margin-top: -12px; }
+}
+@media (max-width: 600px) {
+  #axon .ax-price .ax-btn, #axon .ax-prem-cta .ax-btn, #axon .ax-comp .ax-btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #axon *, #axon *::before, #axon *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; }
+  #axon .ax-marquee-track { animation: none; }
+}
+</style>
+
+<div id="axon">
+  <div class="ax-progress" aria-hidden="true"></div>
+  <div class="ax-cursor" aria-hidden="true"></div>
+  <div class="ax-cursor-dot" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="ax-nav">
+    <div class="ax-wrap">
+      <a href="#ax-inicio" class="ax-brand" aria-label="AxonTraining, inicio">
+        <img src="axon-icono-3d.webp" alt="" width="475" height="340">
+        <b>AXONTRAINING</b>
+      </a>
+      <nav class="ax-links" aria-label="Secciones">
+        <a href="#ax-para-quien">Para quién</a>
+        <a href="#ax-equipo">Equipo</a>
+        <a href="#ax-resultados">Resultados</a>
+        <a href="#ax-planes">Planes</a>
+        <a href="#ax-metodo">Método</a>
+        <a href="#ax-faq">Preguntas</a>
+      </nav>
+      <a class="ax-btn ax-btn--gold" data-wa="Hola Jesús, quiero empezar mi plan con AxonTraining." href="https://wa.me/584145557820" target="_blank" rel="noopener">Empieza hoy</a>
+      <button class="ax-burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="ax-menu"><span></span></button>
+    </div>
+  </header>
+
+  <div class="ax-menu" id="ax-menu" aria-hidden="true">
+    <button class="ax-menu-close" type="button" aria-label="Cerrar menú">✕</button>
+    <a href="#ax-para-quien">Para quién</a>
+    <a href="#ax-equipo">Equipo</a>
+    <a href="#ax-resultados">Resultados</a>
+    <a href="#ax-planes">Planes</a>
+    <a href="#ax-metodo">Método</a>
+    <a href="#ax-faq">Preguntas</a>
+    <a class="ax-btn ax-btn--gold" data-wa="Hola Jesús, quiero empezar mi plan con AxonTraining." href="https://wa.me/584145557820" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="ax-hero" id="ax-inicio">
+      <div class="ax-hero-photo"><img src="hero-jesus-pro.webp" alt="Jesús Vela, entrenador principal de AxonTraining, de perfil sobre fondo negro" width="1300" height="1666" fetchpriority="high"></div>
+      <canvas aria-hidden="true"></canvas>
+      <div class="ax-wrap">
+        <div class="ax-hero-copy">
+          <span class="ax-kick">Jesús Vela y su equipo, Gimnasio Everest, Barinas</span>
+          <h1>
+            <span class="ax-ln"><span>Más intensidad.</span></span>
+            <span class="ax-ln"><span class="ax-outline">Más cabeza.</span></span>
+            <span class="ax-ln"><span class="ax-metal">Más resultados.</span></span>
+          </h1>
+          <p class="ax-hero-sub">Entrenamiento y nutrición hechos a tu medida, con un equipo que te sigue de cerca. En grupo, con un entrenador a tu lado o con el programa Premium de 3 meses.</p>
+          <div class="ax-hero-cta">
+            <a class="ax-btn ax-btn--gold" data-wa="Hola Jesús, vi tu web y quiero empezar mi transformación." href="https://wa.me/584145557820" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7 1 3.7 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z"/></svg>
+              Empieza tu plan por WhatsApp
+            </a>
+            <a class="ax-btn ax-btn--line" href="#ax-planes">Ver planes y precios</a>
+          </div>
+          <div class="ax-facts">
+            <div class="ax-fact"><strong><span data-count="5">5</span>+</strong><span>años entrenando</span></div>
+            <div class="ax-fact"><strong><small>Desde</small> $<span data-count="50">50</span></strong><span>USD por mes</span></div>
+            <div class="ax-fact"><strong><span data-count="3">3</span> meses</strong><span>programa Premium</span></div>
+          </div>
+        </div>
+      </div>
+      <a class="ax-scroll" href="#ax-para-quien" aria-label="Bajar a la siguiente sección"></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="ax-marquee" aria-hidden="true">
+      <div class="ax-marquee-track">
+        <span>Hipertrofia</span><span>Recomposición corporal</span><span>Classic Physique</span><span>Fuerza</span><span>Nutrición con macros</span><span>Alto rendimiento</span><span>Disciplina</span>
+        <span>Hipertrofia</span><span>Recomposición corporal</span><span>Classic Physique</span><span>Fuerza</span><span>Nutrición con macros</span><span>Alto rendimiento</span><span>Disciplina</span>
+      </div>
+    </div>
+
+    <!-- AUDIENCE -->
+    <section class="ax-sec" id="ax-para-quien">
+      <div class="ax-wrap">
+        <div class="ax-head">
+          <span class="ax-kick">Tres puntos de partida, un mismo estándar</span>
+          <h2 class="ax-h2">¿Desde dónde <span class="ax-metal">arrancas?</span></h2>
+          <p class="ax-lead">El plan cambia según tu nivel y tu meta. La exigencia y el seguimiento son los mismos para todos.</p>
+        </div>
+        <div class="ax-aud">
+          <article class="ax-aud-card" tabindex="0">
+            <img src="competencia.webp" alt="Dos atletas con dorsal de competencia posando frente al espejo" width="828" height="1400" loading="lazy">
+            <span class="ax-aud-n">Atletas</span>
+            <div class="ax-aud-body">
+              <h3>Vas a <span class="ax-metal">tarima</span></h3>
+              <p>Preparación para Classic Physique y categorías de fisicoculturismo, con la misma estructura que Jesús usa en su propia preparación.</p>
+              <ul><li>Ciclado de carbohidratos</li><li>Práctica de las 5 poses obligatorias</li><li>Evaluación con Tanita y fotos con luz de tarima</li></ul>
+            </div>
+          </article>
+          <article class="ax-aud-card" tabindex="0">
+            <img src="video-cuerda-poster.webp" alt="Deportista apretando una cuerda de agarre con máximo esfuerzo" width="540" height="960" loading="lazy">
+            <span class="ax-aud-n">Deportistas</span>
+            <div class="ax-aud-body">
+              <h3>Quieres <span class="ax-metal">rendir más</span></h3>
+              <p>Fuerza, potencia y resistencia para tu deporte, con sobrecarga progresiva y sesiones de alta intensidad bien dosificadas.</p>
+              <ul><li>Series al RIR 1-2 con técnica estricta</li><li>Cardio en zona 2 y HIIT controlado</li><li>Recuperación y sueño dentro del plan</li></ul>
+            </div>
+          </article>
+          <article class="ax-aud-card" tabindex="0">
+            <img src="video-remo-poster.webp" alt="Clienta haciendo remo con mancuerna apoyada en un banco" width="540" height="960" loading="lazy">
+            <span class="ax-aud-n">Amateur</span>
+            <div class="ax-aud-body">
+              <h3>Empiezas <span class="ax-metal">de cero</span></h3>
+              <p>Aprendes la técnica correcta, construyes tu base muscular y cambias tu forma de comer sin dietas imposibles.</p>
+              <ul><li>Rutina con series, repeticiones y descansos</li><li>Lista de alimentos fáciles de conseguir</li><li>Dudas resueltas por WhatsApp</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="ax-sec ax-about" id="ax-jesus">
+      <div class="ax-wrap">
+        <div class="ax-about-media">
+          <div class="ax-about-badge"><div><strong>5+</strong><span>años<br>entrenando</span></div></div>
+          <div class="ax-about-main" data-parallax><img src="jesus-retrato.webp" alt="Retrato de estudio de Jesús Vela" width="1000" height="1213" loading="lazy"></div>
+          <div class="ax-about-sub"><img src="jesus-everest.webp" alt="Jesús Vela posando en el área de entrenamiento del Gimnasio Everest" width="914" height="1600" loading="lazy"></div>
+        </div>
+        <div class="ax-about-copy">
+          <span class="ax-kick">El entrenador principal</span>
+          <h2 class="ax-h2">Jesús <span class="ax-metal">Vela</span></h2>
+          <p>Llevo más de cinco años entrenando a otras personas y compito en Classic Physique. Lo que te pido en el gimnasio es lo mismo que me exijo a mí: técnica limpia, intensidad real y constancia semana tras semana.</p>
+          <p>Trabajo en el Gimnasio Everest de Barinas con atletas, deportistas y gente que empieza de cero. Cada plan sale de una evaluación de tu punto de partida y se ajusta con tus métricas, no con suposiciones.</p>
+          <ul class="ax-checks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.4 7.2 17l.9-5.4L4.2 7.7l5.4-.8z"/></svg>Competidor de Classic Physique</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16M7 8v8M17 8v8M2 10v4M22 10v4"/></svg>Sesiones presenciales en Everest</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 20V10M9 20V4M15 20v-7M21 20V8"/></svg>Macros calculados por objetivo</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Revisión y ajustes cada semana</li>
+          </ul>
+          <div class="ax-sign" aria-hidden="true">Jesús Vela</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPO: para quitar o agregar a alguien, borra o duplica su <article class="ax-coach"> -->
+    <section class="ax-sec ax-team" id="ax-equipo">
+      <div class="ax-team-photo"><img src="equipo-pro.webp" alt="César, Jesús Vela y Sebastián, equipo de AxonTraining" width="1800" height="1200" loading="lazy"></div>
+      <div class="ax-wrap">
+        <div class="ax-head ax-team-head">
+          <h2 class="ax-h2">Un método, <span class="ax-metal">todo un equipo</span></h2>
+          <p class="ax-lead">Jesús dirige el método y su equipo lo lleva contigo a la sala. Te acompaña quien esté disponible en el horario que te sirve.</p>
+        </div>
+        <div class="ax-coaches">
+          <article class="ax-coach">
+            <img src="coach-jesus.webp" alt="Jesús Vela, del equipo AxonTraining, con los brazos cruzados" width="900" height="1127" loading="lazy">
+            <div class="ax-coach-body">
+              <h3>Jesús Vela</h3>
+              
+              
+              <p><b>Entrenador principal</b></p>
+              <p>Classic Physique y recomposición corporal. Más de 5 años entrenando a otras personas.</p>
+              <a data-wa="Hola, quiero entrenar con Jesús. ¿Qué horarios tiene disponibles?" href="https://wa.me/584145557820" target="_blank" rel="noopener">Consultar horarios</a>
+            </div>
+          </article>
+          <article class="ax-coach">
+            <img src="coach-cesar.webp" alt="César Rivas, del equipo AxonTraining, con los brazos cruzados" width="900" height="1127" loading="lazy">
+            <div class="ax-coach-body">
+              <h3>César Rivas</h3>
+              <!-- DATOS PROVISIONALES: apellido, especialidad y experiencia. Al poner los reales, borra la línea ax-prov -->
+              <span class="ax-prov">Datos por confirmar</span>
+              <p><b>Fuerza e hipertrofia</b></p>
+              <p>3 años de experiencia en técnica y progresión de cargas.</p>
+              <a data-wa="Hola, quiero entrenar con César. ¿Qué horarios tiene disponibles?" href="https://wa.me/584145557820" target="_blank" rel="noopener">Consultar horarios</a>
+            </div>
+          </article>
+          <article class="ax-coach">
+            <img src="coach-sebastian.webp" alt="Sebastián Molina, del equipo AxonTraining, con los brazos cruzados" width="900" height="1127" loading="lazy">
+            <div class="ax-coach-body">
+              <h3>Sebastián Molina</h3>
+              <!-- DATOS PROVISIONALES: apellido, especialidad y experiencia. Al poner los reales, borra la línea ax-prov -->
+              <span class="ax-prov">Datos por confirmar</span>
+              <p><b>Acondicionamiento y pérdida de grasa</b></p>
+              <p>2 años de experiencia con principiantes y deportistas.</p>
+              <a data-wa="Hola, quiero entrenar con Sebastián. ¿Qué horarios tiene disponibles?" href="https://wa.me/584145557820" target="_blank" rel="noopener">Consultar horarios</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER -->
+    <section class="ax-sec" id="ax-resultados">
+      <div class="ax-wrap">
+        <div class="ax-head ax-head--center">
+          <span class="ax-kick">Clientas reales de AxonTraining</span>
+          <h2 class="ax-h2">El antes <span class="ax-metal">no se olvida</span></h2>
+          <p class="ax-lead">Pasa el cursor sobre cada foto para comparar. En el teléfono, desliza con el dedo.</p>
+        </div>
+        <div class="ax-ba-grid">
+          <div class="ax-ba-item">
+            <div class="ax-ba" tabindex="0" role="slider" aria-label="Comparar antes y después, transformación 2023 a 2025" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <img src="transformacion-1-despues.webp" alt="Después, en 2025" width="683" height="1200" loading="lazy">
+              <div class="ax-ba-top"><img src="transformacion-1-antes.webp" alt="Antes, en 2023" width="683" height="1200" loading="lazy"></div>
+              <div class="ax-ba-line"></div>
+              <div class="ax-ba-knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+              <span class="ax-ba-tag ax-ba-tag--l">Antes 2023</span>
+              <span class="ax-ba-tag ax-ba-tag--r">Después 2025</span>
+              <span class="ax-ba-hint">Pasa el cursor o desliza</span>
+            </div>
+            <div class="ax-ba-cap"><strong>Dos años de proceso</strong><span>Más masa muscular en tren inferior, cintura definida</span></div>
+          </div>
+          <div class="ax-ba-item">
+            <div class="ax-ba" tabindex="0" role="slider" aria-label="Comparar antes y después, transformación 2022 a 2025" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <img src="transformacion-2-despues.webp" alt="Después, en 2025" width="683" height="1200" loading="lazy">
+              <div class="ax-ba-top"><img src="transformacion-2-antes.webp" alt="Antes, en 2022" width="683" height="1200" loading="lazy"></div>
+              <div class="ax-ba-line"></div>
+              <div class="ax-ba-knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+              <span class="ax-ba-tag ax-ba-tag--l">Antes 2022</span>
+              <span class="ax-ba-tag ax-ba-tag--r">Después 2025</span>
+              <span class="ax-ba-hint">Pasa el cursor o desliza</span>
+            </div>
+            <div class="ax-ba-cap"><strong>Tres años de proceso</strong><span>Recomposición corporal con entrenamiento de fuerza</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section class="ax-sec" id="ax-planes">
+      <div class="ax-wrap">
+        <div class="ax-head ax-head--center">
+          <h2 class="ax-h2">Elige cuánto <span class="ax-metal">te acompañamos</span></h2>
+          <p class="ax-lead">Los tres planes parten de tu evaluación y de tu meta. Lo que cambia es qué tan cerca está el equipo de ti.</p>
+        </div>
+        <div class="ax-price-grid">
+          <article class="ax-price ">
+            <h3>Básico</h3>
+            <div class="ax-amount"><strong class="ax-metal">$50</strong><span>USD al mes</span></div>
+            <p class="ax-who">Para quien quiere un plan a su medida y entrenar con la energía de un grupo.</p>
+            <ul class="ax-incl">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Entrenamiento según tus necesidades.</b> <span>Series, repeticiones, descansos y técnica.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Nutrición según tus necesidades.</b> <span>Macros y lista de alimentos para tu objetivo.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Asesoría presencial en grupo.</b> <span>Alrededor de 5 a 10 personas por horario.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Horarios compartidos.</b> <span>De 9:00 a.&nbsp;m. a 12:00 m. y de 2:00 a 7:00 p.&nbsp;m.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Revisión semanal.</b> <span>Ajustes según tus métricas.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Soporte por WhatsApp.</b> <span>Para dudas y avances.</span></div></li>
+            </ul>
+            <div class="ax-promo" data-promo><strong>-10%</strong><span>En tu primer mes si te inscribes en las 24 horas de tu primera visita: $45 USD.</span></div>
+            <a class="ax-btn ax-btn--line" data-wa="Hola Jesús, quiero inscribirme en el Plan Básico ($50 USD al mes)." href="https://wa.me/584145557820" target="_blank" rel="noopener">Quiero el Básico</a>
+          </article>
+          <article class="ax-price ">
+            <h3>Acompañado</h3>
+            <div class="ax-amount"><strong class="ax-metal">$99</strong><span>USD al mes</span></div>
+            <p class="ax-who">Para quien rinde más cuando tiene a alguien corrigiendo cada serie.</p>
+            <ul class="ax-incl">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Todo lo del Básico.</b> <span>Tu plan de entrenamiento y nutrición, revisión y soporte.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Un entrenador contigo en todo el entrenamiento.</b> <span>Sesiones de 1:30&nbsp;h, de la primera serie a la última.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>5 sesiones por semana.</b> <span>Las repartes de lunes a sábado: si fallas un día, te queda otro para recuperarlo.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>En persona o a distancia.</b> <span>Si estás lejos, tu hora y media es por WhatsApp.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Técnica y cargas al momento.</b> <span>Te corrigen mientras entrenas, no después.</span></div></li>
+            </ul>
+            <a class="ax-btn ax-btn--line" data-wa="Hola Jesús, quiero el Plan Acompañado ($99 USD al mes) con un entrenador durante mis sesiones." href="https://wa.me/584145557820" target="_blank" rel="noopener">Quiero el Acompañado</a>
+          </article>
+          <article class="ax-price ax-price--main">
+            <h3>Premium</h3>
+            <div class="ax-amount"><strong class="ax-metal">$399</strong><span>USD al mes<br>durante 3 meses</span></div>
+            <p class="ax-who">Para quien quiere cambiar de verdad y necesita ordenar también lo que pasa fuera del gimnasio.</p>
+            <ul class="ax-incl">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Entrenador de lunes a viernes.</b> <span>1:30&nbsp;h diaria en el horario que definas.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Visita semanal a tu casa o trabajo.</b> <span>Para ordenar tu entorno y tu alimentación.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Gimnasio incluido.</b> <span>La mensualidad del que prefieras, sin tope.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Suplementos incluidos.</b> <span>Proteína, creatina, vitaminas y desparasitante, con guía.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Masaje de victoria.</b> <span>Uno por semana si entrenas al menos 4 días.</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg><div><b>Presencial u online.</b> <span>También para clientes en el extranjero.</span></div></li>
+            </ul>
+            <a class="ax-more" href="#ax-premium">Ver cómo es una semana Premium</a>
+            <a class="ax-btn ax-btn--gold" data-wa="Hola Jesús, quiero aplicar al programa Premium de 3 meses ($399 USD al mes)." href="https://wa.me/584145557820" target="_blank" rel="noopener">Quiero el Premium</a>
+          </article>
+        </div>
+        <div class="ax-paybar">
+          <div class="ax-pay" aria-label="Métodos de pago"><span>Zelle</span><span>Bancolombia</span><span>Nequi</span><span>Binance Pay (USDT)</span><span>Transferencia bancaria</span></div>
+          <p>Pagos en pesos al cambio del día.</p>
+        </div>
+        <article class="ax-comp">
+          <div>
+            <h3>¿Vas a competir?</h3>
+            <p>La preparación Classic Physique lleva su propio protocolo: diagnóstico y proyección de peso para tu categoría, ciclado de carbohidratos, poses obligatorias y monitoreo quincenal. El precio depende de la fase y de las semanas que falten.</p>
+          </div>
+          <a class="ax-btn ax-btn--line" data-wa="Hola Jesús, quiero información sobre la preparación para Classic Physique." href="https://wa.me/584145557820" target="_blank" rel="noopener">Consultar preparación</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PREMIUM -->
+    <section class="ax-sec ax-prem" id="ax-premium">
+      <div class="ax-wrap">
+        <div class="ax-head">
+          <span class="ax-kick">Programa Premium</span>
+          <h2 class="ax-h2">Tres meses para <span class="ax-metal">cambiar de verdad</span></h2>
+          <p class="ax-lead">Entrenar bien una hora no alcanza si el resto del día juega en contra. Por eso el Premium trabaja tu entrenamiento, tu comida y el entorno que te rodea.</p>
+        </div>
+
+        <div class="ax-week">
+          <div class="ax-week-top">
+            <h3>Así es una semana Premium</h3>
+            <p>Toca los días que entrenarías y gana tu masaje.</p>
+          </div>
+          <div class="ax-days" role="group" aria-label="Días de entrenamiento de la semana">
+            <button type="button" class="ax-day" aria-pressed="false"><b>Lunes</b><span>1:30 h</span><small>En el gimnasio</small><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg></i></button>
+            <button type="button" class="ax-day" aria-pressed="false"><b>Martes</b><span>1:30 h</span><small>En el gimnasio</small><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg></i></button>
+            <button type="button" class="ax-day" aria-pressed="false"><b>Miércoles</b><span>1:30 h</span><small>Fuera del gimnasio</small><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg></i></button>
+            <button type="button" class="ax-day" aria-pressed="false"><b>Jueves</b><span>1:30 h</span><small>En el gimnasio</small><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg></i></button>
+            <button type="button" class="ax-day" aria-pressed="false"><b>Viernes</b><span>1:30 h</span><small>En el gimnasio</small><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-11"/></svg></i></button>
+          </div>
+          <div class="ax-win" role="status">
+            <div class="ax-win-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p><strong class="ax-win-t">Te faltan 4 días</strong><span class="ax-win-s">Con 4 días cumplidos en la semana desbloqueas el masaje de victoria.</span></p>
+          </div>
+          <p class="ax-week-note">Semana de ejemplo. Los días dentro y fuera del gimnasio se adaptan a ti.</p>
+        </div>
+
+        <div class="ax-kit">
+          <div class="ax-kit-big">
+            <h3>Vamos a donde comes</h3>
+            <p>Una vez por semana te visitamos en tu casa o en tu trabajo. Revisamos qué tienes a mano, qué te hace fallar y qué cambiar a tu alrededor para que comer bien sea lo fácil.</p>
+          </div>
+          <div>
+            <h3>Tu horario manda</h3>
+            <p>Hora y media diaria de lunes a viernes. Definimos tu horario y te asignamos al entrenador del equipo que lo cubre.</p>
+          </div>
+          <div>
+            <h3>Tu gimnasio, pagado</h3>
+            <p>Eliges dónde entrenar y la mensualidad va incluida durante los 3 meses, sin tope de precio.</p>
+          </div>
+          <div class="ax-kit-big">
+            <h3>¿Vives fuera? Lo hacemos online</h3>
+            <p>Tu entrenador te acompaña en vivo a distancia y la visita semanal se convierte en una videollamada para revisar tu cocina y tu rutina. Los suplementos y el masaje los coordinamos contigo según tu país.</p>
+          </div>
+          <div class="ax-kit-sup">
+            <h3>Suplementos en tus manos</h3>
+            <ul>
+              <li><b>Proteína</b><span>Un scoop después de entrenar, según lo que pida tu alimentación.</span></li>
+              <li><b>Creatina</b><span>Un pote para tu toma diaria.</span></li>
+              <li><b>Vitaminas y desparasitante</b><span>Dentro del paquete, con su guía de uso.</span></li>
+            </ul>
+            <small>Si estás embarazada, tienes una condición médica o tomas medicación, consulta con tu médico antes de usarlos.</small>
+          </div>
+        </div>
+
+        <div class="ax-prem-cta">
+          <p><strong class="ax-metal">$399</strong> USD al mes durante 3 meses. Inversión total: $1.197 USD.</p>
+          <a class="ax-btn ax-btn--gold" data-wa="Hola Jesús, quiero aplicar al programa Premium de 3 meses. Mi meta es: " href="https://wa.me/584145557820" target="_blank" rel="noopener">Aplicar al Premium</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- IN ACTION -->
+    <section class="ax-sec ax-action" id="ax-accion">
+      <div class="ax-action-bg" aria-hidden="true"><video data-src="video-montaje.mp4" muted loop playsinline preload="none"></video></div>
+      <div class="ax-wrap">
+        <div class="ax-head ax-head--center">
+          <span class="ax-kick">Grabado en sesiones reales</span>
+          <h2 class="ax-h2">Cada repetición, <span class="ax-metal">supervisada</span></h2>
+          <p class="ax-lead">Corrección de técnica, control del tempo y empuje en la última serie. Así se ve un día normal de entrenamiento.</p>
+        </div>
+        <div class="ax-reels">
+          <figure class="ax-reel"><video data-src="video-prensa.mp4" poster="video-prensa-poster.webp" muted loop playsinline preload="none"></video><span class="ax-live">EN SESIÓN</span><figcaption><small>Pierna</small>Prensa con supervisión directa</figcaption></figure>
+          <figure class="ax-reel"><video data-src="video-cuerda.mp4" poster="video-cuerda-poster.webp" muted loop playsinline preload="none"></video><span class="ax-live">EN SESIÓN</span><figcaption><small>Agarre</small>Resistencia hasta el fallo técnico</figcaption></figure>
+          <figure class="ax-reel"><video data-src="video-zancada.mp4" poster="video-zancada-poster.webp" muted loop playsinline preload="none"></video><span class="ax-live">EN SESIÓN</span><figcaption><small>Glúteo y pierna</small>Zancada con kettlebell</figcaption></figure>
+          <figure class="ax-reel"><video data-src="video-remo.mp4" poster="video-remo-poster.webp" muted loop playsinline preload="none"></video><span class="ax-live">EN SESIÓN</span><figcaption><small>Espalda</small>Remo unilateral con mancuerna</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHOD -->
+    <section class="ax-sec" id="ax-metodo">
+      <div class="ax-wrap">
+        <div class="ax-head">
+          <span class="ax-kick">El método AxonTraining</span>
+          <h2 class="ax-h2">Cuatro pilares, <span class="ax-metal">cero improvisación</span></h2>
+        </div>
+        <div class="ax-pillars">
+          <div class="ax-pillar">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 24h36M12 16v16M36 16v16M8 20v8M40 20v8M18 20h12"/></svg>
+            <h3>Entrenamiento estructurado</h3>
+            <p>Rutina adaptada a tu nivel actual, pensada para generar tensión mecánica y estímulo muscular real.</p>
+          </div>
+          <div class="ax-pillar">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M24 42c9 0 15-7 15-17 0-6-3-10-7-11-3 0-5 2-8 2s-5-2-8-2c-4 1-7 5-7 11 0 10 6 17 15 17z"/><path d="M24 16c0-5 3-9 7-10"/></svg>
+            <h3>Nutrición antiinflamatoria</h3>
+            <p>Pautas para desinflamar, reducir la retención de líquidos y perder grasa sin sacrificar músculo.</p>
+          </div>
+          <div class="ax-pillar">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 38l12-12 8 8 16-18"/><path d="M32 16h10v10"/></svg>
+            <h3>Sobrecarga progresiva</h3>
+            <p>Un plan claro para subir cargas y volumen semana a semana, para que no te estanques.</p>
+          </div>
+          <div class="ax-pillar">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="13" y="4" width="22" height="40" rx="4"/><path d="M20 38h8M19 16h10M19 22h7"/></svg>
+            <h3>Seguimiento cercano</h3>
+            <p>Soporte directo para resolver dudas, reportar avances y ajustar a tiempo. La constancia no se deja a la suerte.</p>
+          </div>
+        </div>
+
+        <div class="ax-plan">
+          <div class="ax-doc">
+            <div class="ax-doc-top">
+              <img src="axon-icono.webp" alt="" width="444" height="275">
+              <small>Ejemplo real de plan nutricional<br>datos personales ocultos</small>
+            </div>
+            <h3>Plan nutricional personalizado</h3>
+            <p class="ax-doc-goal">Objetivo: recomposición corporal (ganar músculo y bajar grasa abdominal)</p>
+            <div class="ax-kcal"><strong>2.400</strong><span>kcal al día, rango de 2.350 a 2.450</span></div>
+            <div class="ax-macro"><b>Proteína</b><div class="ax-bar"><i style="width:28%"></i></div><em>165 g</em></div>
+            <div class="ax-macro"><b>Carbohidratos</b><div class="ax-bar"><i style="width:46%"></i></div><em>275 g</em></div>
+            <div class="ax-macro"><b>Grasas</b><div class="ax-bar"><i style="width:26%"></i></div><em>68 g</em></div>
+            <div class="ax-meals">
+              <div class="ax-meal"><b>Desayuno</b><span>4 huevos + 2 claras, 80 g de avena o 3 arepas asadas, 25 g de almendras y un cambur.</span></div>
+              <div class="ax-meal"><b>Almuerzo</b><span>200 g de pollo, carne magra o pescado, 220 g de arroz, aguacate y ensalada libre.</span></div>
+              <div class="ax-meal"><b>Pre/post entreno</b><span>1 scoop de whey o 150 g de pollo, 180 g de arroz y 30 g de merey o nueces.</span></div>
+              <div class="ax-meal"><b>Cena</b><span>180 g de proteína magra, 150 g de arroz o papa y vegetales al vapor.</span></div>
+            </div>
+            <p class="ax-doc-note">Incluye reglas de hidratación (3 a 3,5 L de agua al día) y control cada 15 días con peso en ayunas y fotos de frente, perfil y espalda.</p>
+          </div>
+
+          <div>
+            <h3 class="ax-tl-title">Bloque de 8 semanas <span class="ax-metal">Classic Physique</span></h3>
+            <p class="ax-tl-intro">La hoja de ruta que Jesús sigue en su propia preparación y aplica a sus competidores.</p>
+            <div class="ax-tl">
+              <span class="ax-tl-fill" aria-hidden="true"></span>
+              <ol>
+              <li data-n="1"><small>Semanas 1 y 2</small><h4>Adaptación</h4><p>Base calórica fija, fuera ultraprocesados y alcohol, 10.000 pasos y vacío abdominal en ayunas.</p></li>
+              <li data-n="2"><small>Semanas 3 y 4</small><h4>Aceleración</h4><p>Ajuste de carbohidratos según la pérdida semanal, más cardio en zona 2 y foco en amplitud dorsal.</p></li>
+              <li data-n="3"><small>Semanas 5 y 6</small><h4>Consolidación</h4><p>Evaluación de pliegues y cintura, refeed controlado y práctica diaria de las 5 poses obligatorias.</p></li>
+              <li data-n="4"><small>Semanas 7 y 8</small><h4>Cierre de fase</h4><p>Ajuste fino según el espejo, evaluación con Tanita y fotos con luz de tarima.</p></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEPS -->
+    <section class="ax-sec ax-steps-sec" id="ax-empezar">
+      <div class="ax-wrap">
+        <div class="ax-head ax-head--center">
+          <span class="ax-kick">Inicio rápido</span>
+          <h2 class="ax-h2">Así <span class="ax-metal">empiezas</span></h2>
+        </div>
+        <div class="ax-steps">
+          <div class="ax-step"><span class="ax-step-n">01</span><h3>Ficha de registro</h3><p>Eliges tu plan y llenas tus datos, objetivos, tiempo disponible y medidas iniciales.</p></div>
+          <div class="ax-step"><span class="ax-step-n">02</span><h3>Recibes tu plan</h3><p>Te llega tu estructura de entrenamiento y tu plan de alimentación personalizado.</p></div>
+          <div class="ax-step"><span class="ax-step-n">03</span><h3>Fotos de control</h3><p>Registras fotos de frente, perfil y espalda para medir cambios reales.</p></div>
+          <div class="ax-step"><span class="ax-step-n">04</span><h3>Arranca el bloque</h3><p>Empiezas a entrenar y coordinamos tu primer chequeo.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="ax-sec" id="ax-comunidad">
+      <div class="ax-wrap">
+        <div class="ax-head">
+          <span class="ax-kick">Comunidad AxonTraining</span>
+          <h2 class="ax-h2">Gente que <span class="ax-metal">no falta</span></h2>
+          <p class="ax-lead">Atletas, deportistas y clientes que entrenan con nosotros. Toca cualquier foto para verla completa.</p>
+        </div>
+        <div class="ax-gal">
+          <button type="button"><img src="equipo-tarima.webp" alt="Cuatro atletas posando en el área de césped del gimnasio" width="1200" height="1600" loading="lazy"></button>
+          <button type="button"><img src="atletas-pose.webp" alt="Dos atletas mostrando dorsales y tríceps" width="1050" height="1400" loading="lazy"></button>
+          <button type="button"><img src="equipo-grupo.webp" alt="Grupo de clientes de AxonTraining en el gimnasio" width="1200" height="1600" loading="lazy"></button>
+          <button type="button"><img src="jesus-espejo.webp" alt="Jesús Vela haciendo pose de bíceps frente al espejo" width="804" height="1400" loading="lazy"></button>
+          <button type="button"><img src="jesus-frente.webp" alt="Jesús Vela haciendo doble bíceps frontal" width="1200" height="1600" loading="lazy"></button>
+          <button type="button"><img src="hero-jesus.webp" alt="Jesús Vela posando de espalda bajo un foco en el gimnasio" width="969" height="1800" loading="lazy"></button>
+          <button type="button"><img src="equipo-hex.webp" alt="Cuatro atletas posando bajo las luces hexagonales" width="1044" height="1400" loading="lazy"></button>
+          <button type="button"><img src="coach-cliente.webp" alt="Jesús con una clienta después de entrenar" width="1050" height="1400" loading="lazy"></button>
+          <button type="button"><img src="atleta-mnd.webp" alt="Atleta posando de lado en el gimnasio" width="1050" height="1400" loading="lazy"></button>
+          <button type="button"><img src="cliente-amarillo.webp" alt="Clienta mostrando su progreso en el gimnasio" width="1050" height="1400" loading="lazy"></button>
+          <button type="button"><img src="atleta-sombra.webp" alt="Atleta marcando abdomen y serrato en penumbra" width="1050" height="1400" loading="lazy"></button>
+          <button type="button"><img src="equipo-everest.webp" alt="Cuatro hombres del equipo en el Gimnasio Everest" width="1050" height="1400" loading="lazy"></button>
+          <button type="button"><img src="atleta-espalda.webp" alt="Atleta mostrando espalda en doble bíceps posterior" width="787" height="1400" loading="lazy"></button>
+          <button type="button"><img src="equipo-selfie.webp" alt="Clientes celebrando después de una sesión" width="1050" height="1400" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="ax-lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+        <button class="ax-lb-btn ax-lb-x" type="button" aria-label="Cerrar">✕</button>
+        <button class="ax-lb-btn ax-lb-p" type="button" aria-label="Foto anterior">‹</button>
+        <img alt="">
+        <button class="ax-lb-btn ax-lb-n" type="button" aria-label="Foto siguiente">›</button>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="ax-sec ax-faq" id="ax-faq" style="background:var(--coal)">
+      <div class="ax-wrap">
+        <div class="ax-head">
+          <span class="ax-kick">Antes de escribir</span>
+          <h2 class="ax-h2">Preguntas <span class="ax-metal">frecuentes</span></h2>
+          <p class="ax-lead">Si tu duda no está aquí, escríbele a Jesús al +58 414 555 7820.</p>
+        </div>
+        <div class="ax-qa">
+          <details><summary>¿Necesito experiencia previa?<i></i></summary><p>No. El plan parte de una evaluación de tu nivel actual. Si empiezas de cero, la primera fase se enfoca en aprender la técnica y construir una base sólida.</p></details>
+          <details><summary>¿Puedo seguir el plan si no vivo en Barinas?<i></i></summary><p>Sí. El Acompañado se hace también por WhatsApp, con tu hora y media de entrenamiento a distancia, y el Premium tiene versión online para clientes en el extranjero. El Básico es presencial, en Barinas.</p></details>
+          <details><summary>¿Qué diferencia hay entre los tres planes?<i></i></summary><p>En el Básico recibes tu plan y entrenas con asesoría en un grupo de alrededor de 5 a 10 personas. En el Acompañado un entrenador del equipo está contigo en 5 sesiones por semana de hora y media. El Premium suma la visita semanal a tu casa o trabajo, el gimnasio, los suplementos y el masaje de victoria durante 3 meses.</p></details>
+          <details><summary>¿Cuáles son los horarios?<i></i></summary><p>Los grupos del Básico son de 9:00 a.&nbsp;m. a 12:00 m. y de 2:00 a 7:00 p.&nbsp;m. En el Acompañado repartes tus 5 sesiones de lunes a sábado, y en el Premium defines tu horario de lunes a viernes.</p></details>
+          <details><summary>¿Quién me va a entrenar?<i></i></summary><p>Jesús o alguien de su equipo, según quién esté disponible en tu horario. Todos trabajan con el mismo método y con tu plan.</p></details>
+          <details><summary>¿Cómo gano el masaje de victoria?<i></i></summary><p>Es parte del Premium. Cada semana en la que cumples al menos 4 días de entrenamiento te ganas un masaje. La semana siguiente empieza de nuevo.</p></details>
+          <details><summary>¿El Premium garantiza un resultado?<i></i></summary><p>La meta es lograr un cambio en 3 meses y todo el programa está armado para eso. Cuánto cambias depende de tu punto de partida y de tu constancia, por eso medimos tu avance cada semana.</p></details>
+          <details><summary>¿Cada cuánto se ajusta mi plan?<i></i></summary><p>Hay revisión semanal de métricas. Además se registra peso en ayunas y fotos de control para ajustar carbohidratos y cargas según tu evolución.</p></details>
+          <details><summary>¿Cómo pago?<i></i></summary><p>Por Zelle, Bancolombia, Nequi, Binance Pay (USDT) o transferencia bancaria. Los precios están en dólares; si pagas en pesos se usa el cambio del día.</p></details>
+          <details><summary>¿Tengo que dejar de comer lo que me gusta?<i></i></summary><p>El plan usa comida práctica y fácil de conseguir: huevos, arepas, arroz, pollo, papa, frutos secos. Lo que se elimina son los refrescos, jugos azucarados, frituras y ultraprocesados.</p></details>
+          <details data-promo><summary>¿Cómo funciona el 10% de descuento?<i></i></summary><p>Si te inscribes dentro de las 24 horas siguientes a tu primera visita a esta página, tu primer mes del Plan Básico queda en $45 USD. Solo menciónalo al escribir por WhatsApp.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="ax-sec ax-final">
+      <div class="ax-wrap">
+        <img class="ax-final-logo" src="axontraining-logo.webp" alt="Logo AxonTraining: Higher intensity. Smarter results." width="510" height="466" loading="lazy">
+        <h2>Tu próximo <span class="ax-metal">antes y después</span> empieza hoy</h2>
+        <p>Escríbele a Jesús, cuéntale tu meta y recibe tu plan. Sin compromiso para preguntar.</p>
+        <a class="ax-btn ax-btn--gold" data-wa="Hola Jesús, estoy listo para empezar. ¿Qué necesito?" href="https://wa.me/584145557820" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7 1 3.7 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z"/></svg>
+          Escribir a Jesús ahora
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="ax-foot">
+    <div class="ax-wrap">
+      <div class="ax-foot-grid">
+        <div class="ax-foot-brand">
+          <img src="axontraining-logo.webp" alt="AxonTraining" width="510" height="466" loading="lazy">
+          <p>Entrenamiento personalizado y nutrición para atletas, deportistas y principiantes. Higher intensity. Smarter results.</p>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li class="ax-copy-row"><a data-wa="Hola Jesús, vengo de tu web." href="https://wa.me/584145557820" target="_blank" rel="noopener">WhatsApp +58 414 555 7820</a><button class="ax-copy-btn" type="button" data-copy="+584145557820">Copiar</button></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Gimnasio+Everest+Barinas" target="_blank" rel="noopener">Gimnasio Everest, Barinas, Venezuela</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Secciones</h4>
+          <ul>
+            <li><a href="#ax-equipo">Equipo</a></li>
+            <li><a href="#ax-resultados">Transformaciones</a></li>
+            <li><a href="#ax-metodo">Método y plan nutricional</a></li>
+            <li><a href="#ax-planes">Planes y precios</a></li>
+            <li><a href="#ax-premium">Programa Premium</a></li>
+            <li><a href="#ax-faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ax-legal"><span>© 2026 AxonTraining. Jesús Vela.</span><span>Barinas, Venezuela</span></div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a class="ax-wa" data-wa="Hola Jesús, quiero información sobre tus planes." href="https://wa.me/584145557820" target="_blank" rel="noopener" aria-label="Escribir a Jesús por WhatsApp">
+    <span class="ax-wa-tip">¿Hablamos de tu meta?</span>
+    <span class="ax-wa-btn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7 1 3.7 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z"/></svg></span>
+  </a>
+
+  <!-- POPUP 10% -->
+  <div class="ax-pop" role="dialog" aria-modal="true" aria-labelledby="ax-pop-title" aria-hidden="true">
+    <div class="ax-pop-card">
+      <button class="ax-pop-x" type="button" aria-label="Cerrar oferta">✕</button>
+      <img src="axon-icono-3d.webp" alt="" width="475" height="340">
+      <div class="ax-pop-pct ax-metal">10% OFF</div>
+      <h3 id="ax-pop-title">Empieza en menos de 24 horas</h3>
+      <p>Inscríbete en el Plan Básico antes de que termine el contador y tu primer mes queda en <b>$45 USD</b> en lugar de $50.</p>
+      <div class="ax-timer" aria-live="off">
+        <div><strong data-t="h">23</strong><span>horas</span></div>
+        <div><strong data-t="m">59</strong><span>minutos</span></div>
+        <div><strong data-t="s">59</strong><span>segundos</span></div>
+      </div>
+      <a class="ax-btn ax-btn--gold" data-wa="Hola Jesús, quiero aprovechar el 10% de descuento (código AXON10) en mi primer mes." href="https://wa.me/584145557820" target="_blank" rel="noopener">Reclamar mi 10% por WhatsApp</a>
+      <button class="ax-pop-no" type="button">Ahora no, gracias</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  var root = document.getElementById('axon');
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = '1';
+  var WA = '584145557820';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia('(pointer: fine)').matches;
+  var $ = function (s, c) { return (c || root).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || root).querySelectorAll(s)); };
+  var store = {
+    get: function (k, s) { try { return (s ? sessionStorage : localStorage).getItem(k); } catch (e) { return null; } },
+    set: function (k, v, s) { try { (s ? sessionStorage : localStorage).setItem(k, v); } catch (e) {} }
+  };
+
+  // full-bleed inside any Elementor container without horizontal scroll
+  function setSbw() { root.style.setProperty('--sbw', (window.innerWidth - document.documentElement.clientWidth) + 'px'); }
+  setSbw(); window.addEventListener('resize', setSbw);
+
+  // WhatsApp links with prefilled message
+  $$('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(a.getAttribute('data-wa')); });
+
+  // nav state + progress bar
+  var nav = $('.ax-nav'), bar = $('.ax-progress');
+  function onScroll() {
+    var y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
+    nav.classList.toggle('is-solid', y > 40);
+    bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(y / h, 1) : 0) + ')';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // in-page anchors (Elementor-safe smooth scroll)
+  $$('a[href^="#ax-"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (!t) return;
+      e.preventDefault(); closeMenu();
+      t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  // mobile menu
+  var menu = $('.ax-menu'), burger = $('.ax-burger');
+  function closeMenu() { menu.classList.remove('is-open'); menu.setAttribute('aria-hidden', 'true'); burger.setAttribute('aria-expanded', 'false'); }
+  burger.addEventListener('click', function () { menu.classList.add('is-open'); menu.setAttribute('aria-hidden', 'false'); burger.setAttribute('aria-expanded', 'true'); });
+  $('.ax-menu-close').addEventListener('click', closeMenu);
+  $$('a', menu).forEach(function (a) { a.addEventListener('click', closeMenu); });
+
+  // gold embers in hero
+  (function () {
+    var cv = $('.ax-hero canvas'); if (!cv || reduce) return;
+    var ctx = cv.getContext('2d'), parts = [], W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), run = true;
+    function size() { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    function spawn(p, init) { p.x = Math.random() * W; p.y = init ? Math.random() * H : H + 10; p.r = Math.random() * 1.8 + .4; p.vy = Math.random() * .55 + .2; p.vx = (Math.random() - .5) * .25; p.a = Math.random() * .6 + .25; p.t = Math.random() * 6.28; }
+    size(); for (var i = 0; i < (W < 700 ? 40 : 80); i++) { var p = {}; spawn(p, true); parts.push(p); }
+    window.addEventListener('resize', size);
+    new IntersectionObserver(function (e) { run = e[0].isIntersecting; if (run) tick(); }).observe(cv);
+    function tick() {
+      if (!run) return;
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i]; p.t += .02; p.y -= p.vy; p.x += p.vx + Math.sin(p.t) * .2;
+        if (p.y < -10) spawn(p, false);
+        var g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4);
+        g.addColorStop(0, 'rgba(255,236,170,' + p.a + ')'); g.addColorStop(1, 'rgba(212,175,55,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 4, 0, 6.283); ctx.fill();
+      }
+      requestAnimationFrame(tick);
+    }
+  })();
+
+  // before / after: follows the cursor on hover, drag on touch, arrows on keyboard
+  $$('.ax-ba').forEach(function (el) {
+    var cur = 50, target = 50, raf = null, hovering = false;
+    function paint() { el.style.setProperty('--pos', cur + '%'); el.setAttribute('aria-valuenow', Math.round(cur)); }
+    function loop() { cur += (target - cur) * .18; paint(); if (Math.abs(target - cur) > .05) raf = requestAnimationFrame(loop); else { cur = target; paint(); raf = null; } }
+    function go(v) { target = Math.max(0, Math.min(100, v)); if (!raf) raf = requestAnimationFrame(loop); }
+    function fromEvent(e) { var r = el.getBoundingClientRect(); return (e.clientX - r.left) / r.width * 100; }
+    el.addEventListener('pointerenter', function () { hovering = true; el.classList.add('is-touched'); });
+    el.addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse' || e.buttons) go(fromEvent(e)); });
+    el.addEventListener('pointerdown', function (e) { el.classList.add('is-touched'); go(fromEvent(e)); });
+    el.addEventListener('pointerleave', function () { hovering = false; go(50); });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { go(target - 5); el.classList.add('is-touched'); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { go(target + 5); el.classList.add('is-touched'); e.preventDefault(); }
+    });
+    if (!reduce) {
+      new IntersectionObserver(function (en, ob) {
+        if (!en[0].isIntersecting) return; ob.disconnect();
+        setTimeout(function () { if (!hovering) go(80); }, 300);
+        setTimeout(function () { if (!hovering) go(22); }, 1100);
+        setTimeout(function () { if (!hovering) go(50); }, 1900);
+      }, { threshold: .5 }).observe(el);
+    }
+    paint();
+  });
+
+  // videos load and play only when visible
+  var vio = new IntersectionObserver(function (en) {
+    en.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) {
+        if (!v.src && v.dataset.src) { v.src = v.dataset.src; }
+        if (!reduce) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      } else { v.pause(); }
+    });
+  }, { rootMargin: '200px 0px' });
+  $$('video[data-src]').forEach(function (v) {
+    v.addEventListener('error', function () { v.removeAttribute('src'); }, true);
+    vio.observe(v);
+  });
+
+  // counters
+  var cio = new IntersectionObserver(function (en, ob) {
+    en.forEach(function (e) {
+      if (!e.isIntersecting) return; ob.unobserve(e.target);
+      var el = e.target, end = +el.dataset.count, t0 = null;
+      if (reduce) return;
+      function step(t) { if (!t0) t0 = t; var k = Math.min((t - t0) / 1600, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); }
+      el.textContent = '0'; requestAnimationFrame(step);
+    });
+  }, { threshold: .6 });
+  $$('[data-count]').forEach(function (el) { cio.observe(el); });
+
+  // gallery lightbox
+  (function () {
+    var items = $$('.ax-gal button'), lb = $('.ax-lb'), img = $('img', lb), idx = 0, last = null;
+    function show(i) { idx = (i + items.length) % items.length; var s = $('img', items[idx]); img.src = s.currentSrc || s.src; img.alt = s.alt; }
+    function open(i) { last = document.activeElement; show(i); lb.classList.add('is-open'); $('.ax-lb-x').focus(); }
+    function close() { lb.classList.remove('is-open'); if (last) last.focus(); }
+    items.forEach(function (b, i) { b.addEventListener('click', function () { open(i); }); });
+    $('.ax-lb-x').addEventListener('click', close);
+    $('.ax-lb-p').addEventListener('click', function () { show(idx - 1); });
+    $('.ax-lb-n').addEventListener('click', function () { show(idx + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('is-open')) return;
+      if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1);
+    });
+  })();
+
+  // copy phone
+  $$('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = b.dataset.copy;
+      function say(t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copiar'; }, 2200); }
+      function fail() { say(v); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(function () { say('Copiado'); }, fail); else fail();
+    });
+  });
+
+  // WhatsApp bubble tip
+  setTimeout(function () { var w = $('.ax-wa'); w.classList.add('is-tip'); setTimeout(function () { w.classList.remove('is-tip'); }, 5000); }, 12000);
+
+  // semana Premium: 4 días cumplidos desbloquean el masaje
+  (function () {
+    var days = $$('.ax-day'), win = $('.ax-win'), segs = $$('.ax-win-bar i'), t = $('.ax-win-t'), sub = $('.ax-win-s');
+    days.forEach(function (d) {
+      d.addEventListener('click', function () {
+        d.setAttribute('aria-pressed', d.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+        var n = days.filter(function (x) { return x.getAttribute('aria-pressed') === 'true'; }).length, left = 4 - n;
+        segs.forEach(function (s, i) { s.classList.toggle('on', i < n); });
+        win.classList.toggle('is-won', left <= 0);
+        t.textContent = left > 1 ? 'Te faltan ' + left + ' días' : left === 1 ? 'Te falta 1 día' : 'Masaje de victoria ganado';
+        sub.textContent = left > 0 ? 'Con 4 días cumplidos en la semana desbloqueas el masaje de victoria.' : 'Cumpliste la semana. La próxima empieza de nuevo.';
+      });
+    });
+  })();
+
+  // oferta: ventana real de 24 h desde la primera visita; al vencer desaparece de toda la página
+  (function () {
+    var pop = $('.ax-pop'), now = Date.now(), dl = +store.get('axon_deadline');
+    if (!dl) { dl = now + 864e5; store.set('axon_deadline', String(dl)); }
+    function expire() { $$('[data-promo]').forEach(function (e) { e.hidden = true; }); }
+    if (dl <= now) { expire(); return; }
+    var hEl = $('[data-t="h"]', pop), mEl = $('[data-t="m"]', pop), sEl = $('[data-t="s"]', pop);
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+    function tick() { var r = Math.max(0, dl - Date.now()) / 1000 | 0; hEl.textContent = pad(r / 3600 | 0); mEl.textContent = pad((r % 3600) / 60 | 0); sEl.textContent = pad(r % 60); if (!r) { clearInterval(iv); expire(); close(); } }
+    var iv = setInterval(tick, 1000); tick();
+    var last = null;
+    function open() { last = document.activeElement; pop.classList.add('is-open'); pop.setAttribute('aria-hidden', 'false'); $('.ax-pop-x').focus(); store.set('axon_pop', '1', true); }
+    function close() { pop.classList.remove('is-open'); pop.setAttribute('aria-hidden', 'true'); if (last && last.focus) last.focus(); }
+    $('.ax-pop-x').addEventListener('click', close);
+    $('.ax-pop-no').addEventListener('click', close);
+    $('.ax-pop .ax-btn').addEventListener('click', function () { setTimeout(close, 300); });
+    pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && pop.classList.contains('is-open')) close(); });
+    if (!store.get('axon_pop', true) && !document.body.classList.contains('elementor-editor-active')) {
+      // aparece cuando la persona ya vio los planes, no al entrar
+      var seen = false, pio = new IntersectionObserver(function (e) {
+        if (e[0].isIntersecting) seen = true;
+        else if (seen && e[0].boundingClientRect.bottom < 0) { pio.disconnect(); if (dl > Date.now()) open(); }
+      });
+      pio.observe($('#ax-premium'));
+    }
+  })();
+
+  // custom gold cursor (desktop only)
+  if (fine && !reduce) {
+    root.classList.add('has-cursor');
+    var ring = $('.ax-cursor'), dot = $('.ax-cursor-dot'), mx = -100, my = -100, rx = -100, ry = -100;
+    window.addEventListener('pointermove', function (e) { mx = e.clientX; my = e.clientY; dot.style.transform = 'translate(' + mx + 'px,' + my + 'px)'; }, { passive: true });
+    (function follow() { rx += (mx - rx) * .16; ry += (my - ry) * .16; ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px)'; requestAnimationFrame(follow); })();
+    $$('a, button, .ax-coach, .ax-ba, .ax-aud-card, summary').forEach(function (el) {
+      el.addEventListener('pointerenter', function () { ring.classList.add('is-hover'); });
+      el.addEventListener('pointerleave', function () { ring.classList.remove('is-hover'); });
+    });
+  }
+
+  // scroll choreography (GSAP). Content is fully visible if GSAP does not load.
+  if (window.gsap && window.ScrollTrigger && !reduce) {
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.to('#axon .ax-hero-photo img', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '#axon .ax-hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('#axon .ax-hero-copy', { yPercent: -18, opacity: .2, ease: 'none', scrollTrigger: { trigger: '#axon .ax-hero', start: 'center center', end: 'bottom top', scrub: true } });
+    $$('.ax-head').forEach(function (h) {
+      gsap.from(h.children, { y: 50, opacity: .1, duration: 1, stagger: .1, ease: 'power3.out', scrollTrigger: { trigger: h, start: 'top 85%', once: true } });
+    });
+    gsap.from('#axon .ax-aud-card', { y: 80, opacity: .2, duration: 1.1, stagger: .14, ease: 'power3.out', scrollTrigger: { trigger: '#axon .ax-aud', start: 'top 85%', once: true } });
+    gsap.fromTo('#axon .ax-about-main', { clipPath: 'inset(12% 12% 12% 12% round 26px)' }, { clipPath: 'inset(0% 0% 0% 0% round 26px)', duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '#axon .ax-about', start: 'top 75%', once: true } });
+    gsap.to('#axon .ax-about-main img', { yPercent: -14, ease: 'none', scrollTrigger: { trigger: '#axon .ax-about', start: 'top bottom', end: 'bottom top', scrub: true } });
+    gsap.from('#axon .ax-about-sub', { y: 120, rotate: 4, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '#axon .ax-about', start: 'top 70%', once: true } });
+    gsap.from('#axon .ax-about-badge', { scale: .4, rotate: -40, duration: 1.2, ease: 'back.out(1.8)', scrollTrigger: { trigger: '#axon .ax-about', start: 'top 70%', once: true } });
+    gsap.from('#axon .ax-coach', { y: 80, opacity: .15, duration: 1.1, stagger: .12, ease: 'power3.out', scrollTrigger: { trigger: '#axon .ax-coaches', start: 'top 88%', once: true } });
+    gsap.from('#axon .ax-ba-item', { y: 90, opacity: .15, duration: 1.2, stagger: .18, ease: 'power3.out', scrollTrigger: { trigger: '#axon .ax-ba-grid', start: 'top 85%', once: true } });
+    gsap.from('#axon .ax-reel', { y: 120, opacity: .1, rotate: function (i) { return i % 2 ? 3 : -3; }, duration: 1.2, stagger: .12, ease: 'power3.out', scrollTrigger: { trigger: '#axon .ax-reels', start: 'top 88%', once: true } });
+    gsap.from('#axon .ax-pillar', { y: 60, opacity: .15, duration: 1, stagger: .12, ease: 'power3.out', scrollTrigger: { trigger: '#axon .ax-pillars', start: 'top 85%', once: true } });
+    gsap.from('#axon .ax-bar i', { width: 0, duration: 1.6, stagger: .15, ease: 'expo.out', scrollTrigger: { trigger: '#axon .ax-doc', start: 'top 75%', once: true } });
+    gsap.from('#axon .ax-doc', { rotateX: 14, y: 70, opacity: .2, transformPerspective: 1200, duration: 1.3, ease: 'expo.out', scrollTrigger: { trigger: '#axon .ax-plan', start: 'top 85%', once: true } });
+    gsap.fromTo('#axon .ax-tl-fill', { scaleY: 0 }, { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '#axon .ax-tl', start: 'top 75%', end: 'bottom 55%', scrub: true } });
+    gsap.from('#axon .ax-step', { y: 70, opacity: .15, duration: 1, stagger: .12, ease: 'power3.out', scrollTrigger: { trigger: '#axon .ax-steps', start: 'top 85%', once: true } });
+    gsap.from('#axon .ax-price', { y: 80, opacity: .15, duration: 1.2, stagger: .15, ease: 'power3.out', scrollTrigger: { trigger: '#axon .ax-price-grid', start: 'top 85%', once: true } });
+    gsap.from('#axon .ax-gal button', { y: 60, opacity: .1, duration: .9, stagger: .05, ease: 'power2.out', scrollTrigger: { trigger: '#axon .ax-gal', start: 'top 85%', once: true } });
+    gsap.from('#axon .ax-final-logo', { scale: .6, opacity: .1, duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: '#axon .ax-final', start: 'top 75%', once: true } });
+    window.addEventListener('load', function () { ScrollTrigger.refresh(); });
+  }
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HealthAndBeautyBusiness", "name": "AxonTraining", "telephone": "+584145557820", "address": {"@type": "PostalAddress", "addressLocality": "Barinas", "addressCountry": "VE"}, "makesOffer": [{"@type": "Offer", "name": "Plan Básico, mensual", "price": "50", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Plan Acompañado, mensual", "price": "99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Programa Premium, mensual por 3 meses", "price": "399", "priceCurrency": "USD"}]}</script>
+</body>
+</html>
